@@ -1077,9 +1077,14 @@
   }
 
   // Ime osobe: prije pretrage uklanja godine iz zapisa.
-  function matchPersonField(value, query, aliases = []) {
-    if (matchName(personName(value), query)) return true;
-    return Array.isArray(aliases) && aliases.some(alias => matchName(alias, query));
+  function matchPersonField(value, query) {
+    if (!query) return true;
+    // Match complete consecutive name words, never stems or hidden aliases.
+    const tokens = normalize(query).replace(/-/g, ' ').split(/\s+/).filter(Boolean);
+    if (!tokens.length) return false;
+    const words = normalize(personName(value).replace(/\([^)]*\)/g, ' ').split(/\s+[–—]\s+/)[0])
+      .replace(/-/g, ' ').split(/\s+/).filter(Boolean);
+    return words.some((word, i) => tokens.every((token, j) => words[i + j] === token));
   }
 
   // Šifra: traži podniz (npr. "3.1.1" nalazi sve što počinje tim kodom).
@@ -1107,7 +1112,7 @@
 
     const found = Object.values(nodes).filter(rec =>
       matchField(rec.code, qCode)
-      && matchPersonField(recLabel(rec), qPerson, rec.aliases)
+      && matchPersonField(recLabel(rec), qPerson)
       && matchName(recFather(rec), qFather)
       && matchName(recMother(rec), qMother)
     );
