@@ -1168,6 +1168,17 @@
     ]
   },
   "private": {
+    "2.3.4.1.1.1.4.1-K1": [
+      {
+        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/madita.jpg",
+        "alt": "Madita Johannova",
+        "caption": "Madita Johannova",
+        "altEn": "Madita Johannova",
+        "captionEn": "Madita Johannova",
+        "altDe": "Madita Johannova",
+        "captionDe": "Madita Johannova"
+      }
+    ],
     "3.1.1.1.4.1": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/trosic.jpg",
