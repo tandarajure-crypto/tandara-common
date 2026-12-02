@@ -254,6 +254,8 @@
 
   // Attach Snježana's portrait wherever her existing, visible record is present.
   function placeSnjezanaPortrait() {
+    // These living family portraits are for the private archive only.
+    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
     const code = '3.3.1.1.3.1.3-K1';
     const caption = 'Snježana marijanova';
     const src = 'https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/snjezana.jpg';
@@ -302,6 +304,8 @@
 
   // Attach Silvana's portrait wherever her existing, visible record is present.
   function placeSilvanaPortrait() {
+    // These living family portraits are for the private archive only.
+    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
     const code = '2.3.4.1.3.1.4-K1';
     const caption = 'Silvana Marijanova';
     const src = 'https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/silvana.jpg';
@@ -404,6 +408,8 @@
 
   // Additional photographs of Nediljko and his son, attached only to visible records.
   function placeNediljkoFamilyPhotos() {
+    // These living family portraits are for the private archive only.
+    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
     const base = 'https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/';
     const records = [
       {code:'2.3.4.1.3.1.3.1', name:'Nediljko Milanov', caption:'Nediljko i Vesna', file:'nediljko.jpg', original:'nediljkomilanov62.jpg'},

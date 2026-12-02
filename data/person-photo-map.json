@@ -11,17 +11,6 @@
         "captionDe": "Marijan, Sohn von Jozo"
       }
     ],
-    "3.1.1.1.4.1-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/budimirusa.jpg",
-        "alt": "Anica rođ. Budimir",
-        "caption": "Anica rođ. Budimir",
-        "altEn": "Anica née Budimir",
-        "captionEn": "Anica née Budimir",
-        "altDe": "Anica geb. Budimir",
-        "captionDe": "Anica geb. Budimir"
-      }
-    ],
     "2.3.4.1.1.1.4": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/antevlade.jpg",
@@ -81,22 +70,6 @@
         "captionEn": "Cvitan Antin"
       }
     ],
-    "4.1.1.4.4.4.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/marijantandara.jpg",
-        "alt": "Marijan Tandara",
-        "caption": "Marijan Tandara",
-        "altEn": "Marijan Tandara",
-        "captionEn": "Marijan Tandara"
-      }
-    ],
-    "4.1.1.4.4.5.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/dariomatin.jpg",
-        "alt": "Dario Matin",
-        "caption": "Dario Matin"
-      }
-    ],
     "3.1.1.1.2.1": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov1.jpg",
@@ -143,15 +116,6 @@
         "altEn": "Milan Mirkov"
       }
     ],
-    "3.1.1.1.2.1.1.2.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/damirdaliborov.jpg",
-        "alt": "Damir Tandara",
-        "caption": "Damir Tandara",
-        "altEn": "Damir Tandara",
-        "captionEn": "Damir Tandara"
-      }
-    ],
     "3.1.1.1.4.1.1": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/nikolatrosic.jpg",
@@ -175,15 +139,6 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/andalukina.jpg",
         "alt": "Anđa r. Kovač",
         "caption": "Anđa r. Kovač"
-      }
-    ],
-    "3.1.1.2.1.2.3.1.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marinalenov.jpg",
-        "alt": "Marin Tandara",
-        "caption": "Marin Tandara",
-        "altEn": "Marin Tandara",
-        "captionEn": "Marin Tandara"
       }
     ],
     "3.1.1.2.8.1": [
@@ -218,13 +173,6 @@
         "captionEn": "Ivan, son of Josip – 1960"
       },
       {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-02.jpg",
-        "alt": "Ivanova obitelj – 1968.",
-        "caption": "Ivanova obitelj – 1968.",
-        "altEn": "Ivan’s family – 1968",
-        "captionEn": "Ivan’s family – 1968"
-      },
-      {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-03.jpg",
         "altEn": "Ivan, son of Josip and Jure, son of Ivan – 2022",
         "captionEn": "Ivan, son of Josip and Jure, son of Ivan – 2022",
@@ -232,25 +180,11 @@
         "caption": "Ivan Josipov i Jure Ivanov – 2022."
       },
       {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-04.jpg",
-        "altEn": "Ivan, son of Josip with his great-grandchild",
-        "captionEn": "Ivan, son of Josip with his great-grandchild",
-        "alt": "Ivan Josipov s praunukom",
-        "caption": "Ivan Josipov s praunukom"
-      },
-      {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-06.jpg",
         "alt": "Fotografija uz šifru 3.1.1.2.8.1.1",
         "caption": "",
         "altEn": "Photo for code 3.1.1.2.8.1.1",
         "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-07.jpg",
-        "altEn": "Ivan, son of Josip with his family",
-        "captionEn": "Ivan, son of Josip with his family",
-        "alt": "Ivan Josipov u krugu obitelji",
-        "caption": "Ivan Josipov u krugu obitelji"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-05.jpg",
@@ -276,135 +210,9 @@
         "captionEn": "Jure, son of Ivan"
       },
       {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-02.jpg",
-        "alt": "Jure Ivanov i supruga Ruža",
-        "caption": "Jure i Ruža-1980.",
-        "altEn": "Jure, son of Ivan and Ruža, née Kosić – 1980",
-        "captionEn": "Jure, son of Ivan and Ruža, née Kosić – 1980"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-03.jpg",
-        "alt": "Jure i Ruža – 2007.",
-        "caption": "Jure i Ruža-2007.",
-        "altEn": "Jure and Ruža – 2007",
-        "captionEn": "Jure and Ruža – 2007"
-      },
-      {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-04.jpg",
         "altEn": "Jure, son of Ivan skiing",
         "captionEn": "Jure, son of Ivan skiing"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-05.jpg",
-        "altEn": "Jure and Ruža with their grandchildren",
-        "captionEn": "Jure and Ruža with their grandchildren"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-06.jpg",
-        "altEn": "Jure and Ruža with their grandchildren",
-        "captionEn": "Jure and Ruža with their grandchildren"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-08.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-09.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-SP-1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1-SP-1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-SP-1-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1-SP-1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-SP-1-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1-SP-1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-00.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-02.jpg",
-        "altEn": "Ivica Julio with his son",
-        "captionEn": "Ivica Julio and his son"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-03.jpg",
-        "altEn": "Ivica Julio, son of Jure and Ana, née Mikuš, with their children",
-        "captionEn": "Ivica Julio and Ana, née Mikuš, with their children"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-04.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-01.jpg",
-        "alt": "Marin Tin Jurin",
-        "caption": "Marin Tin",
-        "altEn": "Marin Tin, son of Jure",
-        "captionEn": "Marin Tin"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-02.jpg",
-        "altEn": "Marin Tin, son of Jure and Ivana, née Kereta",
-        "captionEn": "Marin Tin and Ivana, née Kereta"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.2.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.2.1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.2.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.2.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.2.2-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.2.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.2.2",
-        "captionEn": ""
       }
     ],
     "3.1.1.2.8.1.2": [
@@ -414,56 +222,6 @@
         "caption": "Milan Josipov i Slavka rođ. Budimir",
         "altEn": "Milan, son of Josip and Slavka, née Budimir",
         "captionEn": "Milan, son of Josip and Slavka, née Budimir"
-      }
-    ],
-    "3.1.1.2.8.1.2-K2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2-K2-01.jpg",
-        "alt": "Ana Milanova",
-        "caption": "Ana Milanova",
-        "altEn": "Ana, daughter of Milan",
-        "captionEn": "Ana, daughter of Milan"
-      }
-    ],
-    "3.1.1.2.8.1.2.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.1-01.jpg",
-        "alt": "Jozo Milanov",
-        "caption": "Jozo Milanov",
-        "altEn": "Jozo, son of Milan",
-        "captionEn": "Jozo, son of Milan"
-      }
-    ],
-    "3.1.1.2.8.1.2.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-01.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-03.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-02.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.2-K1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-K1-02.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2-K1",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2-K1",
-        "captionEn": ""
       }
     ],
     "3.1.1.2.8.1-K2": [
@@ -482,22 +240,6 @@
         "caption": "Neda Josipova",
         "altEn": "Neda, daughter of Josip",
         "captionEn": "Neda, daughter of Josip"
-      }
-    ],
-    "3.1.1.2.8.1-K4": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-K4-01.jpg",
-        "alt": "Matija Josipova",
-        "caption": "Matija Josipova",
-        "altEn": "Matija, daughter of Josip",
-        "captionEn": "Matija, daughter of Josip"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-K4-02.jpg",
-        "alt": "Matija sa obitelji",
-        "caption": "Matija sa obitelji",
-        "altEn": "Matija with her family",
-        "captionEn": "Matija with her family"
       }
     ],
     "3.1.2.1.1.1.1": [
@@ -543,27 +285,6 @@
         "caption": "Željko Matin",
         "altEn": "Željko Matin",
         "captionEn": "Željko Matin"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vanjinirod.jpg",
-        "alt": "Željko Matin i supruga",
-        "caption": "Željko Matin i supruga",
-        "altEn": "Željko Matin and his wife",
-        "captionEn": "Željko Matin and his wife"
-      }
-    ],
-    "3.3.1.2.1.3.1.1.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ivicamijin75.jpg",
-        "altEn": "Ivica, son of Mijo",
-        "captionEn": "Ivica, son of Mijo"
-      }
-    ],
-    "2.3.1.2.3.3.1.1-K1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/hedviga.jpg",
-        "alt": "Hedviga Dinina",
-        "caption": "Hedviga Dinova"
       }
     ],
     "2.3.1.2.3.3.3": [
@@ -589,25 +310,6 @@
         "captionEn": "Jozo Piin"
       }
     ],
-    "2.3.1.2.3.4.4": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/piodomin.jpg",
-        "alt": "Pio Dominikov",
-        "caption": "Pio Dominikov"
-      }
-    ],
-    "2.3.1.2.3.4.5": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/sveto.jpg",
-        "alt": "Sveto Dominikov",
-        "caption": "Sveto Dominikov"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/sveto1.jpg",
-        "alt": "Sveto Dominikov",
-        "caption": "Sveto Dominikov"
-      }
-    ],
     "2.3.1.2.3.5": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/matejurin.jpg",
@@ -624,13 +326,6 @@
         "caption": "Toma Matin",
         "altEn": "Toma Matin",
         "captionEn": "Toma Matin"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/tominovjencanje.jpg",
-        "alt": "Božica, Mara i Toma",
-        "caption": "Božica, Mara i Toma",
-        "altEn": "Božica, Mara and Toma",
-        "captionEn": "Božica, Mara and Toma"
       }
     ],
     "2.3.1.2.3.5.1-K1": [
@@ -695,13 +390,6 @@
         "caption": "Mijo i Slavka",
         "altEn": "Mijo and Slavka",
         "captionEn": "Mijo and Slavka"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
-        "alt": "Mijo Marijanov (1908.) — gornji red, 2. osoba slijeva.",
-        "caption": "Mijo Marijanov (1908.) — gornji red, 2. osoba slijeva.",
-        "altEn": "Mijo, son of Marijan (born 1908) — top row, 2nd person from the left.",
-        "captionEn": "Mijo, son of Marijan (born 1908) — top row, 2nd person from the left."
       }
     ],
     "2.3.4.1.3.1.3.2": [
@@ -905,231 +593,6 @@
         "captionEn": ""
       }
     ],
-    "3.1.1.2.8.1.1.1.1-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-SP-1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1-SP-1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.1.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-04.png",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-05.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-06.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1.1-07.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.1-K1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-K-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1-K1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-K1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1-K1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-K1-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1-K1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.1-K1-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.1-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.1-K1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.2-K1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-K1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2-K1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-K1-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2-K1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.2.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.1-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.1-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.1-04.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.1-05.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.2.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.2-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.2",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.2-03.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.2",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.2-02.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.2",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2.2-04.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2.2",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.1.1.2-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-SP-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2-SP-1",
-        "captionEn": ""
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1.2-SP-1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.1.1.2-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.1.1.2-SP-1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.1-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.1-SP1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.2.1-SP-1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.2.1-SP-1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.1.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.1.1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.2.1.1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.2.1.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.1-K1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.1-K1-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.2.1-K1",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.2.1-K1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.1.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.1.2-01.jpg",
-        "alt": "Fotografija uz šifru 3.1.1.2.8.1.2.1.2",
-        "caption": "",
-        "altEn": "Photo for code 3.1.1.2.8.1.2.1.2",
-        "captionEn": ""
-      }
-    ],
     "3.1.2.5.2.1": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ikingrob.jpg",
@@ -1137,33 +600,6 @@
         "caption": "Ivan Stipanov",
         "altEn": "Ivan, son of Stipan",
         "captionEn": "Ivan, son of Stipan"
-      }
-    ],
-    "3.1.1.2.8.1.2.2-SP-1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2.-SP1-01.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2-SP-1",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2-SP-1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.2.1": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2.1-01.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2.1",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2.1",
-        "captionEn": ""
-      }
-    ],
-    "3.1.1.2.8.1.2.2.2": [
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2.2-01.jpg",
-        "alt": "Fotografija – 3.1.1.2.8.1.2.2.2",
-        "caption": "",
-        "altEn": "Photo – 3.1.1.2.8.1.2.2.2",
-        "captionEn": ""
       }
     ]
   },
