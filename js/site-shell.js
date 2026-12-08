@@ -881,7 +881,9 @@
           hr:
             Object.freeze({
               label:
-                "Život kroz tri stoljeća",
+                (location.hostname === "tandarajure-crypto.github.io" && location.pathname.startsWith("/Tandara/"))
+                  ? "Život kroz 5 stoljeća"
+                  : "Život kroz tri stoljeća",
 
               route:
                 "zivot.html"
@@ -1481,6 +1483,13 @@
           markCurrentLink(
             link
           );
+
+          // Public Croatian life chapters belong to the same menu item.
+          if (key === "life" && resolvedLanguage === "hr" &&
+              location.hostname === "tandarajure-crypto.github.io" &&
+              /^\/Tandara\/zivot-(?:0[0-9]|1[01])-hr\.html$/.test(location.pathname)) {
+            link.setAttribute("aria-current", "page");
+          }
 
         }
       );
