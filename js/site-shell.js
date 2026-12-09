@@ -899,7 +899,9 @@
           de:
             Object.freeze({
               label:
-                "Leben durch drei Jahrhunderte",
+                (location.hostname === "privat-tvz.pages.dev" || location.hostname.endsWith(".privat-tvz.pages.dev") || /^zivot-(?:0[0-9]|1[01])-de\.html$/.test(pathFile))
+                  ? "Leben im Wandel von fünf Jahrhunderten"
+                  : "Leben durch drei Jahrhunderte",
 
               route:
                 "zivot-de.html"
@@ -1482,9 +1484,9 @@
             link
           );
 
-          // Croatian life chapters belong to the same menu item on both sites.
-          if (key === "life" && resolvedLanguage === "hr" &&
-              /^zivot-(?:0[0-9]|1[01])-hr\.html$/.test(pathFile)) {
+          // Life chapters belong to the same menu item on both sites.
+          if (key === "life" && /^(hr|de)$/.test(resolvedLanguage) &&
+              /^zivot-(?:0[0-9]|1[01])-(?:hr|de)\.html$/.test(pathFile)) {
             link.setAttribute("aria-current", "page");
           }
 
