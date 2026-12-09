@@ -1086,10 +1086,17 @@
      POMOĆNE FUNKCIJE
      ======================================================= */
 
+  // Cloudflare Pages uses extensionless URLs; GitHub Pages retains .html.
+  // Treat both forms, including the directory index, as the same page.
+  function normalizePagePath(pathname) {
+    return pathname
+      .replace(/\/index\.html$/i, "/")
+      .replace(/\.html$/i, "")
+      .replace(/\/+$/, "") || "/";
+  }
+
   function currentPathname() {
-    return new URL(
-      window.location.href
-    ).pathname;
+    return normalizePagePath(window.location.pathname);
   }
 
 
@@ -1112,7 +1119,7 @@
     if (
       linkUrl.origin ===
         window.location.origin &&
-      linkUrl.pathname ===
+      normalizePagePath(linkUrl.pathname) ===
         currentPathname()
     ) {
 
@@ -1484,7 +1491,7 @@
 
           // Life chapters belong to the same menu item on both sites.
           if (key === "life" && /^(hr|de)$/.test(resolvedLanguage) &&
-              /^zivot-(?:0[0-9]|1[01])-(?:hr|de)\.html$/.test(pathFile)) {
+              /^zivot-(?:0[0-9]|1[01])-(?:hr|de)(?:\.html)?$/.test(pathFile)) {
             link.setAttribute("aria-current", "page");
           }
 
