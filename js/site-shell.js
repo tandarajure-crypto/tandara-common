@@ -899,9 +899,7 @@
           de:
             Object.freeze({
               label:
-                (location.hostname === "privat-tvz.pages.dev" || location.hostname.endsWith(".privat-tvz.pages.dev") || /^zivot-(?:0[0-9]|1[01])-de\.html$/.test(pathFile))
-                  ? "Leben im Wandel von fünf Jahrhunderten"
-                  : "Leben durch drei Jahrhunderte",
+                "Leben im Wandel von fünf Jahrhunderten",
 
               route:
                 "zivot-de.html"
