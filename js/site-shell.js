@@ -890,7 +890,7 @@
           en:
             Object.freeze({
               label:
-                "Life Across Three Centuries",
+                "Life Across Five Centuries",
 
               route:
                 "zivot-en.html"
@@ -1490,8 +1490,8 @@
           );
 
           // Life chapters belong to the same menu item on both sites.
-          if (key === "life" && /^(hr|de)$/.test(resolvedLanguage) &&
-              /^zivot-(?:0[0-9]|1[01])-(?:hr|de)(?:\.html)?$/.test(pathFile)) {
+          if (key === "life" && /^(hr|en|de)$/.test(resolvedLanguage) &&
+              /^zivot-(?:0[0-9]|1[01])-(?:hr|en|de)(?:\.html)?$/.test(pathFile)) {
             link.setAttribute("aria-current", "page");
           }
 
