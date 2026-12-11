@@ -1112,7 +1112,8 @@
 
     const found = Object.values(nodes).filter(rec =>
       matchField(rec.code, qCode)
-      && matchPersonField(recLabel(rec), qPerson)
+      && (matchPersonField(recLabel(rec), qPerson)
+        || (Array.isArray(rec.searchNames) && rec.searchNames.some(name => matchPersonField(name, qPerson))))
       && matchName(recFather(rec), qFather)
       && matchName(recMother(rec), qMother)
     );
