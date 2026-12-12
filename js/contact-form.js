@@ -12,7 +12,7 @@
   const form = document.querySelector(".archive-contact-form");
   if (!form) return;
 
-  const lang = window.TandaraLanguage?.get() || "hr";
+  const lang = document.documentElement.lang || window.TandaraLanguage?.get() || "hr";
   const isEnglish = lang.startsWith("en");
   const isGerman = lang.startsWith("de");
   const submitButton = form.querySelector('button[type="submit"]');
@@ -71,22 +71,49 @@
   if (publish) publish.addEventListener("change", syncPublish);
   syncPublish();
 
+  const messages = {
+    hr: {name:"Upišite svoje ime i prezime.",city:"Upišite mjesto u kojem živite.",country:"Odaberite državu s ponuđenog popisa.",email:"Upišite ispravnu e-mail adresu, npr. ime@primjer.hr.",privacy:"Označite da ste upoznati s Politikom privatnosti.",message:"Upišite poruku koju želite poslati."},
+    en: {name:"Enter your full name.",city:"Enter the city or town where you live.",country:"Select your country from the list.",email:"Enter a valid email address, e.g. name@example.com.",privacy:"Confirm that you have read the Privacy Policy.",message:"Enter the message you want to send."},
+    de: {name:"Geben Sie Ihren Vor- und Nachnamen ein.",city:"Geben Sie Ihren Wohnort ein.",country:"Wählen Sie Ihr Land aus der Liste aus.",email:"Geben Sie eine gültige E-Mail-Adresse ein, z. B. name@beispiel.de.",privacy:"Bestätigen Sie, dass Sie die Datenschutzerklärung zur Kenntnis genommen haben.",message:"Geben Sie die Nachricht ein, die Sie senden möchten."}
+  }[isGerman?"de":isEnglish?"en":"hr"];
+  const fields = [
+    ["name",form.querySelector("#ime, #name")],
+    ["city",form.querySelector("#contact-city")],
+    ["country",form.querySelector("#contact-country")],
+    ["email",form.querySelector('input[type="email"]')],
+    ["privacy",form.querySelector('input[type="checkbox"][required]')],
+    ["message",messageField]
+  ];
+  function checkFields(){
+    for(const [key,field] of fields){
+      if(!field)continue;
+      field.setCustomValidity("");
+      if(!field.checkValidity() || (field.type==="text" && !field.value.trim())){
+        field.setCustomValidity(messages[key]);
+        field.focus();
+        field.reportValidity();
+        return false;
+      }
+    }
+    return true;
+  }
+  for(const [,field] of fields){
+    if(!field)continue;
+    for(const event of ["input","change"])field.addEventListener(event,()=>field.setCustomValidity(""));
+  }
+  form.noValidate=true;
+
   form.addEventListener("submit", (event) => {
     if (event.defaultPrevented) return;
 
     trimTextFields();
     syncPublish();
 
-    if (!form.checkValidity()) {
-      event.preventDefault();
-      form.reportValidity();
-      const firstInvalid = form.querySelector(":invalid");
-      if (firstInvalid) firstInvalid.focus();
-      return;
-    }
+    if (!checkFields()) { event.preventDefault(); return; }
 
     if (honey && honey.value.trim()) {
       event.preventDefault();
+      window.alert(isGerman?"Laden Sie die Seite neu und füllen Sie das Formular erneut aus.":isEnglish?"Reload the page and fill in the form again.":"Osvježite stranicu i ponovno ispunite obrazac.");
       return;
     }
 
