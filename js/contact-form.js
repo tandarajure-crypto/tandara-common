@@ -18,46 +18,10 @@
   const submitButton = form.querySelector('button[type="submit"]');
   const honey = form.querySelector('input[name="_honey"]');
   const messageField = form.querySelector(
-    'textarea[name="Poruka"], textarea[name="Message"]'
+    'textarea[name="Poruka"], textarea[name="Message"], textarea[name="Nachricht"]'
   );
-  const inquiryType = form.querySelector("#vrsta-upita, #request-type");
-  const identityConfirmation = form.querySelector(
-    "#potvrda-identiteta, #identity-confirmation"
-  );
-  const normalContactAction = form.action;
-  const privateAccessEndpoint =
-    "https://privat-tvz.pages.dev/__public-access-request";
-  const privateValues = [
-    "Zahtjev za pristup privatnom arhivu",
-    "Request for access to the private archive",
-    "Antrag auf Zugang zum privaten Archiv"
-  ];
-  const privateOption = inquiryType && Array.from(inquiryType.options).find(
-    (option) => privateValues.includes(option.value)
-  );
-  if (privateOption) privateOption.disabled = false;
-  const loadedAt = Date.now();
-  const minFillTimeMs = 5000;
   const cooldownMs = 60000;
   const storageKey = "tandara-contact-last-submit-v1";
-
-  function isPrivateAccessRequest() {
-    return Boolean(
-      inquiryType && privateValues.includes(inquiryType.value)
-    );
-  }
-
-  function updateIdentityRequirement() {
-    if (!identityConfirmation) return;
-
-    const required = isPrivateAccessRequest();
-    identityConfirmation.required = required;
-    identityConfirmation.setAttribute(
-      "aria-required",
-      required ? "true" : "false"
-    );
-    identityConfirmation.setCustomValidity("");
-  }
 
   function showMessage(hr, en) {
     if (!success) return;
@@ -93,16 +57,25 @@
       });
   }
 
-  if (inquiryType) {
-    inquiryType.addEventListener("change", updateIdentityRequirement);
+  const publish = form.querySelector('[data-publish-message]');
+  const names = form.querySelector('[data-publish-details]');
+  function syncPublish() {
+    if (!publish || !names) return;
+    const allow = publish.querySelector('input[value="DA"]:checked, input[value="YES"]:checked, input[value="JA"]:checked');
+    names.hidden = !allow;
+    if (!allow) {
+      const no = names.querySelector('input[value="NE"], input[value="NO"], input[value="NEIN"]');
+      if (no) no.checked = true;
+    }
   }
-  updateIdentityRequirement();
+  if (publish) publish.addEventListener("change", syncPublish);
+  syncPublish();
 
   form.addEventListener("submit", (event) => {
     if (event.defaultPrevented) return;
 
     trimTextFields();
-    updateIdentityRequirement();
+    syncPublish();
 
     if (!form.checkValidity()) {
       event.preventDefault();
@@ -118,15 +91,6 @@
     }
 
     const now = Date.now();
-    if (now - loadedAt < minFillTimeMs) {
-      event.preventDefault();
-      showMessage(
-        "Obrazac je poslan prebrzo. Pričekajte nekoliko sekundi i pokušajte ponovno.",
-        "The form was submitted too quickly. Please wait a few seconds and try again."
-      );
-      return;
-    }
-
     const lastSubmit = getLastSubmit();
     const remaining = cooldownMs - (now - lastSubmit);
     if (lastSubmit && remaining > 0) {
@@ -151,9 +115,6 @@
       }
     }
 
-    form.action = isPrivateAccessRequest()
-      ? privateAccessEndpoint
-      : normalContactAction;
 
     setLastSubmit(now);
     if (submitButton) {
