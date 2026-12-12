@@ -103,6 +103,41 @@
   }
   form.noValidate=true;
 
+  const progressText = {
+    hr: ["Slanje poruke je u tijeku.", "Obrazac se predaje vanjskom servisu za dostavu poruka. Pričekajte potvrdu. Ako se pojavi sigurnosna provjera (CAPTCHA), slijedite upute na zaslonu. Nemojte zatvarati stranicu ni ponovno slati obrazac.", "Slanje još nije potvrđeno. Obrada može trajati dulje zbog veze ili sigurnosne provjere. Ako se ništa ne promijeni, provjerite internetsku vezu. Prije ponovnog slanja provjerite jeste li primili potvrdu e-mailom.", "Provjerite potvrdu prije ponovnog slanja"],
+    en: ["Your message is being submitted.", "The form is being handed to an external message delivery service. Wait for confirmation. If a security check (CAPTCHA) appears, follow the instructions on screen. Do not close the page or submit again.", "Submission has not yet been confirmed. Processing may take longer because of the connection or a security check. If nothing changes, check your internet connection. Before resubmitting, check whether you received a confirmation email.", "Check for confirmation before resubmitting"],
+    de: ["Ihre Nachricht wird übermittelt.", "Das Formular wird an einen externen Versanddienst übergeben. Warten Sie auf die Bestätigung. Falls eine Sicherheitsprüfung (CAPTCHA) erscheint, folgen Sie den Anweisungen auf dem Bildschirm. Schließen Sie die Seite nicht und senden Sie das Formular nicht erneut.", "Die Übermittlung ist noch nicht bestätigt. Die Verarbeitung kann aufgrund der Verbindung oder einer Sicherheitsprüfung länger dauern. Falls sich nichts ändert, prüfen Sie Ihre Internetverbindung. Prüfen Sie vor dem erneuten Senden, ob Sie eine Bestätigung per E-Mail erhalten haben.", "Bestätigung vor erneutem Senden prüfen"]
+  }[isGerman?"de":isEnglish?"en":"hr"];
+  let progressTimer;
+  let progressBox;
+  let originalButtonText = submitButton?.textContent;
+  function showProgress(){
+    if(!submitButton)return;
+    progressBox=document.createElement("div");
+    progressBox.setAttribute("role","status");
+    progressBox.setAttribute("aria-live","polite");
+    progressBox.style.cssText="margin:1rem 0;padding:1rem;border:1px solid #376da8;border-radius:8px;background:#edf5ff;color:#153e70;line-height:1.55";
+    const title=document.createElement("strong");
+    title.textContent=progressText[0];
+    const detail=document.createElement("p");
+    detail.style.margin=".5rem 0 0";
+    detail.textContent=progressText[1];
+    progressBox.append(title,detail);
+    submitButton.insertAdjacentElement("afterend",progressBox);
+    progressBox.scrollIntoView({block:"nearest"});
+    progressTimer=window.setTimeout(()=>{
+      detail.textContent=progressText[2];
+      submitButton.textContent=progressText[3];
+    },15000);
+  }
+  window.addEventListener("pageshow",()=>{
+    if(!progressBox)return;
+    window.clearTimeout(progressTimer);
+    progressBox.remove();
+    progressBox=null;
+    if(submitButton){submitButton.disabled=false;submitButton.removeAttribute("aria-disabled");submitButton.textContent=originalButtonText;}
+  });
+
   form.addEventListener("submit", (event) => {
     if (event.defaultPrevented) return;
 
@@ -148,6 +183,7 @@
       submitButton.disabled = true;
       submitButton.setAttribute("aria-disabled", "true");
       submitButton.textContent = isGerman ? "Wird gesendet…" : isEnglish ? "Sending…" : "Šaljem…";
+      showProgress();
     }
   });
 })();
