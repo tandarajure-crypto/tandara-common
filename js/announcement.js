@@ -199,7 +199,13 @@
     image.alt = imageAlt;
     image.decoding = "async";
     image.fetchPriority = "high";
-    image.addEventListener("error", () => closeDialog(false));
+    image.addEventListener("error", () => {
+      if (config.allowMissingImage === true && config.imageOnly !== true) {
+        image.remove();
+      } else {
+        closeDialog(false);
+      }
+    });
 
     panel.append(closeButton, heading, image);
 
