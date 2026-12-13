@@ -221,3 +221,14 @@
   font: 600 1rem / 1.5 system-ui, sans-serif;
   text-align: center;
 }
+
+/* Materice illustration: retain a visible close control, independent of artwork. */
+.tandara-announcement--image-only:has(img[src*="/poruke/materice.png"]) .tandara-announcement__close {
+  top: .5rem; right: .5rem; width: clamp(2.8rem, 5vw, 4rem);
+  min-width: 44px; min-height: 44px; border: 3px solid #fff;
+  padding: 0 0 .1em; color: #fff; background: #c5162e;
+  box-shadow: 0 3px 14px rgb(0 0 0 / 48%);
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+.tandara-announcement--image-only:has(img[src*="/poruke/materice.png"]) .tandara-announcement__close:hover,
+.tandara-announcement--image-only:has(img[src*="/poruke/materice.png"]) .tandara-announcement__close:focus-visible { background: #9f1024; }
