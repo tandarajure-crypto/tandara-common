@@ -195,11 +195,23 @@
 
     const image = document.createElement("img");
     image.className = "tandara-announcement__image";
+    const previews = {
+      "poruke/ocici.png": "6196d3dcb805ea47.webp",
+      "poruke/ditinci.png": "8891cd4cf84b0570.webp",
+      "poruke/materice.png": "b0cdaa23fa4f10db.webp",
+      "poruke/prvanediljadosasca.png": "453a677581c40e4a.webp"
+    };
+    const original = new URL(imageUrl);
+    const key = original.pathname.slice(commonRoot.pathname.length);
+    if (original.origin === commonRoot.origin && original.pathname.startsWith(commonRoot.pathname) && previews[key]) {
+      image.srcset = new URL("preview/" + previews[key], commonRoot).href + " 1x";
+    }
     image.src = imageUrl;
     image.alt = imageAlt;
     image.decoding = "async";
     image.fetchPriority = "high";
     image.addEventListener("error", () => {
+      if (image.srcset) { image.removeAttribute("srcset"); return; }
       if (config.allowMissingImage === true && config.imageOnly !== true) {
         image.remove();
       } else {

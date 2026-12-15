@@ -1752,13 +1752,16 @@
 
   function loadTemplate() {
 
-    // Always load the shared template. The private site does not maintain
-    // a separate copy; this preserves the established shared-shell behavior.
+    const embedded = document.getElementById("tandara-site-shell");
+    const menu = embedded?.content?.querySelector('[data-role="site-shell"]');
+    if (menu) return Promise.resolve(menu.cloneNode(true));
+
+    // Older pages can still use the common template.
     return fetch(
       templateUrl,
       {
         cache:
-          "no-cache",
+          "default",
 
         credentials:
           "omit"
@@ -2274,7 +2277,13 @@
   }
 
   document.addEventListener('error', (event) => {
-    if (event.target instanceof HTMLImageElement) fail(event.target);
+    const img = event.target;
+    if (!(img instanceof HTMLImageElement)) return;
+    if (img.srcset.includes('/tandara-common/preview/') && !img.classList.contains('tandara-announcement__image')) {
+      img.removeAttribute('srcset');
+      return;
+    }
+    fail(img);
   }, true);
   document.addEventListener('load', (event) => {
     if (!(event.target instanceof HTMLImageElement) || event.target.naturalWidth === 0) return;

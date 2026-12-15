@@ -28,15 +28,6 @@
 
   // Central photo registry: each image is keyed by the person's unique genealogy code.
   // Public diagrams receive only the public mapping; the private site receives the combined mapping.
-  let photoRegistry = { public: {}, private: {} };
-  try {
-    const registryUrl = new URL('https://tandarajure-crypto.github.io/tandara-common/data/person-photo-map.json');
-    const registryResponse = await fetch(registryUrl.href, { cache: 'no-cache' });
-    if (registryResponse.ok) photoRegistry = await registryResponse.json();
-  } catch (error) {
-    console.warn('TANDARA diagram: središnji registar fotografija nije dostupan.', error);
-  }
-
   const nodes = DATA.nodes || {};
   const primary = DATA.primary || {};
   const sideByHost = DATA.sideByHost || {};
@@ -73,13 +64,27 @@
   }
 
   const isPrivateSite = window.location.hostname.toLowerCase() === 'privat-tvz.pages.dev' || /\/PRIVAT(?:\/|$)/i.test(window.location.pathname);
-  const registeredByCode = isPrivateSite
-    ? { ...(photoRegistry.public || {}), ...(photoRegistry.private || {}) }
-    : (photoRegistry.public || {});
-  for (const [code, photos] of Object.entries(registeredByCode)) {
-    applyPhotoRegistry(nodes[code], code, photos);
-    if (primary[code] && primary[code] !== nodes[code]) applyPhotoRegistry(primary[code], code, photos);
+  let registryPromise;
+  let activeCard;
+  async function loadPhotos() {
+    let photoRegistry = { public: {}, private: {} };
+    try {
+      const registryUrl = new URL('https://tandarajure-crypto.github.io/tandara-common/data/person-photo-map.json');
+      const registryResponse = await fetch(registryUrl.href, { cache: 'default' });
+      if (registryResponse.ok) photoRegistry = await registryResponse.json();
+    } catch (error) {
+      console.warn('TANDARA diagram: središnji registar fotografija nije dostupan.', error);
+    }
+
+    const registeredByCode = isPrivateSite
+      ? { ...(photoRegistry.public || {}), ...(photoRegistry.private || {}) }
+      : (photoRegistry.public || {});
+    for (const [code, photos] of Object.entries(registeredByCode)) {
+      applyPhotoRegistry(nodes[code], code, photos);
+      if (primary[code] && primary[code] !== nodes[code]) applyPhotoRegistry(primary[code], code, photos);
+    }
   }
+
   const rootCode = (DATA.meta && DATA.meta.rootCode) || document.body.dataset.rootCode || Object.keys(primary)[0] || '';
   // Kronološko sortiranje primjenjuje se samo na Matinu granu.
   const sortMatinaBranch = rootCode === '4.0';
@@ -442,6 +447,20 @@
     detailsDates.innerHTML = dateHtml(rec);
     detailsParents.textContent = `${TXT.father}: ${recFather(rec) || TXT.missing} · ${TXT.mother}: ${recMother(rec) || TXT.missing}`;
     detailsImage.replaceChildren();
+    detailsImage.hidden = true;
+    activeCard = code;
+    registryPromise ??= loadPhotos();
+    registryPromise.then(() => {
+      if (activeCard === code && !detailsBox.hidden) renderPhotos(rec);
+    });
+    const detail = String(recDetail(rec) || '').trim();
+    detailsText.innerHTML = formatDetailHtml(detail, rec);
+    detailsText.hidden = !detail;
+    detailsBox.hidden = false;
+  }
+
+  function renderPhotos(rec) {
+    detailsImage.replaceChildren();
     const photos = Array.isArray(rec.photos) && rec.photos.length ? rec.photos : [{
       src: localized(rec, 'photo'), alt: localized(rec, 'photoAlt'),
       caption: localized(rec, 'photoCaption')
@@ -486,10 +505,6 @@
       detailsImage.append(figure);
     }
     detailsImage.hidden = !detailsImage.childElementCount;
-    const detail = String(recDetail(rec) || '').trim();
-    detailsText.innerHTML = formatDetailHtml(detail, rec);
-    detailsText.hidden = !detail;
-    detailsBox.hidden = false;
   }
 
   function showStatus(message) {
