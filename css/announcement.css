@@ -219,3 +219,42 @@
   font: 600 1rem / 1.5 system-ui, sans-serif;
   text-align: center;
 }
+
+/* Keep the larger touch target clear of text printed on the poster. */
+@media (max-width: 760px), (pointer: coarse) and (max-width: 1024px) {
+  .tandara-announcement--image-only {
+    --close-size: max(88px, clamp(5.6rem, 10vw, 8rem));
+  }
+  .tandara-announcement--image-only .tandara-announcement__panel {
+    overflow: auto;
+    box-shadow: none;
+  }
+  .tandara-announcement--image-only .tandara-announcement__close {
+    position: sticky;
+    top: 0;
+    right: auto;
+    align-self: flex-end;
+    flex: none;
+    width: var(--close-size);
+    height: var(--close-size);
+    font-size: clamp(4rem, 8vw, 6rem);
+    border-width: 4px;
+    margin-bottom: 8px;
+    touch-action: manipulation;
+  }
+}
+@media (orientation: landscape) and (max-width: 760px),
+       (orientation: landscape) and (pointer: coarse) and (max-width: 1024px) {
+  .tandara-announcement--image-only {
+    width: min(calc(100vw - 2rem), calc((100dvh - 2rem) * 1.5 + var(--close-size) + 8px));
+  }
+  .tandara-announcement--image-only .tandara-announcement__panel {
+    padding-right: calc(var(--close-size) + 8px);
+    box-sizing: border-box;
+  }
+  .tandara-announcement--image-only .tandara-announcement__close {
+    position: absolute;
+    right: 0;
+    margin: 0;
+  }
+}
