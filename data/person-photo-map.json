@@ -17,14 +17,18 @@
         "alt": "Ante Vlade Ivanov",
         "caption": "Ante Vlade Ivanov",
         "altEn": "Ante Vlade, son of Ivan",
-        "captionEn": "Ante Vlade, son of Ivan"
+        "captionEn": "Ante Vlade, son of Ivan",
+        "captionDe": "Ante Vlade, Sohn von Ivan",
+        "altDe": "Ante Vlade, Sohn von Ivan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/antevlade2.jpg",
         "alt": "Ante Vlade Ivanov – druga fotografija",
         "caption": "Ante Vlade Ivanov",
         "altEn": "Ante Vlade, son of Ivan – second photograph",
-        "captionEn": "Ante Vlade, son of Ivan"
+        "captionEn": "Ante Vlade, son of Ivan",
+        "captionDe": "Ante Vlade, Sohn von Ivan",
+        "altDe": "Ante Vlade, Sohn von Ivan"
       }
     ],
     "4.1.1.4.4.1.1": [
@@ -33,7 +37,9 @@
         "alt": "Ante Marijanov",
         "caption": "Ante Marijanov",
         "altEn": "Ante",
-        "captionEn": "Ante"
+        "captionEn": "Ante",
+        "captionDe": "Ante",
+        "altDe": "Ante"
       }
     ],
     "4.1.1.4.4.1.2": [
@@ -42,14 +48,18 @@
         "alt": "Dinko Marijanov",
         "caption": "Dinko Marijanov",
         "altEn": "Dinko",
-        "captionEn": "Dinko"
+        "captionEn": "Dinko",
+        "captionDe": "Dinko",
+        "altDe": "Dinko"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/dinko-marijanov1.jpg",
         "alt": "Dinko Marijanov",
         "caption": "Dinko Marijanov",
         "altEn": "Dinko",
-        "captionEn": "Dinko"
+        "captionEn": "Dinko",
+        "captionDe": "Dinko",
+        "altDe": "Dinko"
       }
     ],
     "4.1.1.4.4.1.2-SP-1": [
@@ -76,28 +86,36 @@
         "alt": "Putovnica Mirka Markova iz 1939.",
         "caption": "Putovnica iz 1939.",
         "altEn": "Mirko, son of Marko passport from 1939",
-        "captionEn": "Passport from 1939"
+        "captionEn": "Passport from 1939",
+        "captionDe": "Reisepass von 1939",
+        "altDe": "Reisepass von 1939"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov2.jpg",
         "alt": "Izvod iz matične knjige umrlih za Mirka Markova",
         "caption": "Izvod iz matične knjige umrlih",
         "altEn": "Extract from the death register for Mirko, son of Marko",
-        "captionEn": "Extract from the death register"
+        "captionEn": "Extract from the death register",
+        "captionDe": "Auszug aus dem Sterberegister",
+        "altDe": "Auszug aus dem Sterberegister"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov3.jpg",
         "alt": "Original osmrtnica Mirka Markova",
         "caption": "Original osmrtnica",
         "altEn": "Original death notice of Mirko, son of Marko",
-        "captionEn": "Original death notice"
+        "captionEn": "Original death notice",
+        "captionDe": "Todesanzeige im Original",
+        "altDe": "Todesanzeige im Original"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov4.jpg",
         "alt": "Mirko Markov",
         "caption": "Mirko Markov",
         "altEn": "Mirko, son of Marko",
-        "captionEn": "Mirko, son of Marko"
+        "captionEn": "Mirko, son of Marko",
+        "captionDe": "Mirko, Sohn von Marko",
+        "altDe": "Mirko, Sohn von Marko"
       }
     ],
     "3.1.1.1.2.1.1": [
@@ -131,14 +149,19 @@
         "alt": "Nikola Marijanov i Marija Lukić",
         "caption": "Nikola Marijanov (1939.–2018.) i Marija Lukić (1939.–2021.)",
         "altEn": "Nikola, son of Marijan and Marija Lukić",
-        "captionEn": "Nikola, son of Marijan (1939–2018) and Marija Lukić (1939–2021)"
+        "captionEn": "Nikola, son of Marijan (1939–2018) and Marija Lukić (1939–2021)",
+        "captionDe": "Nikola, Sohn von Marijan (1939–2018) und Marija Lukić (1939–2021)",
+        "altDe": "Nikola, Sohn von Marijan (1939–2018) und Marija Lukić (1939–2021)"
       }
     ],
     "3.1.1.1.4.2": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/andalukina.jpg",
         "alt": "Anđa r. Kovač",
-        "caption": "Anđa r. Kovač"
+        "caption": "Anđa r. Kovač",
+        "captionEn": "Anđa née Kovač",
+        "captionDe": "Anđa geb. Kovač",
+        "altDe": "Anđa geb. Kovač"
       }
     ],
     "3.1.1.2.8.1": [
@@ -147,21 +170,27 @@
         "alt": "Josip Jurin i Anica rođ. Dragun",
         "caption": "Josip Jurin i Anica rođ. Dragun",
         "altEn": "Josip, son of Jure and Anica, née Dragun",
-        "captionEn": "Josip, son of Jure and Anica, née Dragun"
+        "captionEn": "Josip, son of Jure and Anica, née Dragun",
+        "captionDe": "Josip, Sohn von Jure und Anica, geb. Dragun",
+        "altDe": "Josip, Sohn von Jure und Anica, geb. Dragun"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-2-Z.jpg",
         "alt": "Dijagram potomaka Josipa Jurina",
         "caption": "Dijagram potomaka Josipa Jurina",
         "altEn": "Diagram of Josip Jurin's descendants",
-        "captionEn": "Diagram of Josip Jurin's descendants"
+        "captionEn": "Diagram of Josip Jurin's descendants",
+        "captionDe": "Stammbaum der Nachkommen von Josip Jurin",
+        "altDe": "Stammbaum der Nachkommen von Josip Jurin"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-03.jpg",
         "alt": "Obiteljska grobnica Josipa Jurina",
         "caption": "Obiteljska grobnica Josipa Jurina",
         "altEn": "Family grave of Josip, son of Jure",
-        "captionEn": "Family grave of Josip, son of Jure"
+        "captionEn": "Family grave of Josip, son of Jure",
+        "captionDe": "Familiengrab von Josip, Sohn von Jure",
+        "altDe": "Familiengrab von Josip, Sohn von Jure"
       }
     ],
     "3.1.1.2.8.1.1": [
@@ -170,14 +199,18 @@
         "alt": "Ivan Josipov – 1960.",
         "caption": "Ivan Josipov – 1960.",
         "altEn": "Ivan, son of Josip – 1960",
-        "captionEn": "Ivan, son of Josip – 1960"
+        "captionEn": "Ivan, son of Josip – 1960",
+        "captionDe": "Ivan, Sohn von Josip – 1960",
+        "altDe": "Ivan, Sohn von Josip – 1960"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-03.jpg",
         "altEn": "Ivan, son of Josip and Jure, son of Ivan – 2022",
         "captionEn": "Ivan, son of Josip and Jure, son of Ivan – 2022",
         "alt": "Ivan Josipov i Jure Ivanov – 2022.",
-        "caption": "Ivan Josipov i Jure Ivanov – 2022."
+        "caption": "Ivan Josipov i Jure Ivanov – 2022.",
+        "captionDe": "Ivan, Sohn von Josip und Jure, Sohn von Ivan – 2022",
+        "altDe": "Ivan, Sohn von Josip und Jure, Sohn von Ivan – 2022"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-06.jpg",
@@ -191,7 +224,9 @@
         "alt": "Grob Ivana Josipova",
         "caption": "Grob Ivana Josipova",
         "altEn": "Grave of Ivan, son of Josip",
-        "captionEn": "Grave of Ivan, son of Josip"
+        "captionEn": "Grave of Ivan, son of Josip",
+        "captionDe": "Grab von Ivan, Sohn von Josip",
+        "altDe": "Grab von Ivan, Sohn von Josip"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-08.jpg",
@@ -207,12 +242,16 @@
         "alt": "Jure Ivanov",
         "caption": "Jure Ivanov",
         "altEn": "Jure, son of Ivan",
-        "captionEn": "Jure, son of Ivan"
+        "captionEn": "Jure, son of Ivan",
+        "captionDe": "Jure, Sohn von Ivan",
+        "altDe": "Jure, Sohn von Ivan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-04.jpg",
         "altEn": "Jure, son of Ivan skiing",
-        "captionEn": "Jure, son of Ivan skiing"
+        "captionEn": "Jure, son of Ivan skiing",
+        "captionDe": "Jure, Sohn von Ivan beim Skifahren",
+        "altDe": "Jure, Sohn von Ivan beim Skifahren"
       }
     ],
     "3.1.1.2.8.1.2": [
@@ -221,7 +260,9 @@
         "alt": "Milan Josipov i Slavka rođ. Budimir",
         "caption": "Milan Josipov i Slavka rođ. Budimir",
         "altEn": "Milan, son of Josip and Slavka, née Budimir",
-        "captionEn": "Milan, son of Josip and Slavka, née Budimir"
+        "captionEn": "Milan, son of Josip and Slavka, née Budimir",
+        "captionDe": "Milan, Sohn von Josip und Slavka, geb. Budimir",
+        "altDe": "Milan, Sohn von Josip und Slavka, geb. Budimir"
       }
     ],
     "3.1.1.2.8.1-K2": [
@@ -230,7 +271,9 @@
         "alt": "Mara Josipova",
         "caption": "Mara Josipova",
         "altEn": "Mara, daughter of Josip",
-        "captionEn": "Mara, daughter of Josip"
+        "captionEn": "Mara, daughter of Josip",
+        "captionDe": "Mara, Tochter von Josip",
+        "altDe": "Mara, Tochter von Josip"
       }
     ],
     "3.1.1.2.8.1-K3": [
@@ -239,7 +282,9 @@
         "alt": "Neda Josipova",
         "caption": "Neda Josipova",
         "altEn": "Neda, daughter of Josip",
-        "captionEn": "Neda, daughter of Josip"
+        "captionEn": "Neda, daughter of Josip",
+        "captionDe": "Neda, Tochter von Josip",
+        "altDe": "Neda, Tochter von Josip"
       }
     ],
     "3.1.2.1.1.1.1": [
@@ -257,7 +302,9 @@
         "alt": "Ante Mirkov",
         "caption": "Ante Mirkov",
         "altEn": "Ante, son of Mirko",
-        "captionEn": "Ante, son of Mirko"
+        "captionEn": "Ante, son of Mirko",
+        "captionDe": "Ante, Sohn von Mirko",
+        "altDe": "Ante, Sohn von Mirko"
       }
     ],
     "3.3.1.1.3.1.3": [
@@ -275,7 +322,9 @@
         "alt": "Sabina Ivičina – Sabina Tandara Knezović",
         "caption": "Sabina Ivičina",
         "altEn": "Sabina, daughter of Ivica – Sabina Tandara Knezović",
-        "captionEn": "Sabina, daughter of Ivica"
+        "captionEn": "Sabina, daughter of Ivica",
+        "captionDe": "Sabina, Tochter von Ivica",
+        "altDe": "Sabina, Tochter von Ivica"
       }
     ],
     "3.3.1.2.1.4.5.1": [
@@ -293,14 +342,18 @@
         "alt": "Jozo Piin",
         "caption": "Jozo Piin",
         "altEn": "Jozo, son of Pio",
-        "captionEn": "Jozo, son of Pio"
+        "captionEn": "Jozo, son of Pio",
+        "captionDe": "Jozo, Sohn von Pio",
+        "altDe": "Jozo, Sohn von Pio"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/jozopiin1.jpg",
         "alt": "Jozo Piin",
         "caption": "Jozo Piin",
         "altEn": "Jozo, son of Pio",
-        "captionEn": "Jozo, son of Pio"
+        "captionEn": "Jozo, son of Pio",
+        "captionDe": "Jozo, Sohn von Pio",
+        "altDe": "Jozo, Sohn von Pio"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/jozopiin3.jpg",
@@ -350,7 +403,9 @@
         "alt": "Grafički prikaz grananja prezimena",
         "caption": "Grafički prikaz grananja prezimena",
         "altEn": "Graphic representation of surname branching",
-        "captionEn": "Graphic representation of surname branching"
+        "captionEn": "Graphic representation of surname branching",
+        "captionDe": "Verzweigung des Familiennamens",
+        "altDe": "Verzweigung des Familiennamens"
       }
     ],
     "2.3.4.1.1.5.2.1": [
@@ -366,7 +421,9 @@
         "alt": "Marijan Lovrin",
         "caption": "Marijan Lovrin",
         "altEn": "Marijan, son of Lovro",
-        "captionEn": "Marijan, son of Lovro"
+        "captionEn": "Marijan, son of Lovro",
+        "captionDe": "Marijan, Sohn von Lovro",
+        "altDe": "Marijan, Sohn von Lovro"
       }
     ],
     "2.3.4.1.3.1": [
@@ -381,15 +438,19 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/mijomarijanov.jpg",
         "alt": "Mijo i Slavka",
         "caption": "Mijo i Slavka",
-        "altEn": "Mijo i Slavka",
-        "captionEn": "Mijo i Slavka"
+        "altEn": "Mijo and Slavka",
+        "captionEn": "Mijo and Slavka",
+        "captionDe": "Mijo und Slavka",
+        "altDe": "Mijo und Slavka"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/mijoslavka.jpg",
         "alt": "Mijo i Slavka",
         "caption": "Mijo i Slavka",
         "altEn": "Mijo and Slavka",
-        "captionEn": "Mijo and Slavka"
+        "captionEn": "Mijo and Slavka",
+        "captionDe": "Mijo und Slavka",
+        "altDe": "Mijo und Slavka"
       }
     ],
     "2.3.4.1.3.1.3.2": [
@@ -443,7 +504,9 @@
         "caption": "Marija rođ. Lekić",
         "captionEn": "Marija née Lekić",
         "alt": "Marija rođ. Lekić",
-        "altEn": "Marija née Lekić"
+        "altEn": "Marija née Lekić",
+        "captionDe": "Marija geb. Lekić",
+        "altDe": "Marija geb. Lekić"
       }
     ],
     "3.1.1.1.4.2-SP-1": [
@@ -452,7 +515,9 @@
         "caption": "Anđa rođ. Kovač",
         "captionEn": "Anđa née Kovač",
         "alt": "Anđa rođ. Kovač",
-        "altEn": "Anđa née Kovač"
+        "altEn": "Anđa née Kovač",
+        "captionDe": "Anđa geb. Kovač",
+        "altDe": "Anđa geb. Kovač"
       }
     ],
     "3.1.1.2.8.1.2-SP-1": [
@@ -461,7 +526,9 @@
         "caption": "Milan Josipov i Slavka rođ. Budimir",
         "captionEn": "Milan Josipov and Slavka née Budimir",
         "alt": "Milan Josipov i Slavka rođ. Budimir",
-        "altEn": "Milan Josipov and Slavka née Budimir"
+        "altEn": "Milan Josipov and Slavka née Budimir",
+        "captionDe": "Milan Josipov und Slavka geb. Budimir",
+        "altDe": "Milan Josipov und Slavka geb. Budimir"
       }
     ],
     "3.1.1.2.8.1-SP-1": [
@@ -488,7 +555,9 @@
         "caption": "Zlata rođ. Vučemil",
         "captionEn": "Zlata née Vučemil",
         "alt": "Zlata rođ. Vučemil",
-        "altEn": "Zlata née Vučemil"
+        "altEn": "Zlata née Vučemil",
+        "captionDe": "Zlata geb. Vučemil",
+        "altDe": "Zlata geb. Vučemil"
       }
     ],
     "2.3.4.1.3.2-K3": [
@@ -524,7 +593,9 @@
         "caption": "Danica rođ. Malenica",
         "captionEn": "Danica née Malenica",
         "alt": "Danica rođ. Malenica",
-        "altEn": "Danica née Malenica"
+        "altEn": "Danica née Malenica",
+        "captionDe": "Danica geb. Malenica",
+        "altDe": "Danica geb. Malenica"
       }
     ],
     "2.3.4.1": [
@@ -533,14 +604,18 @@
         "alt": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "caption": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "altEn": "Tandara Lovrić family tomb – left section",
-        "captionEn": "Tandara Lovrić family tomb – left section"
+        "captionEn": "Tandara Lovrić family tomb – left section",
+        "captionDe": "Familiengrab Tandara Lovrić – linker Teil",
+        "altDe": "Familiengrab Tandara Lovrić – linker Teil"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/groblovrica2.jpg",
         "alt": "Obiteljska grobnica Tandara Lovrić – desni dio",
         "caption": "Obiteljska grobnica Tandara Lovrić – desni dio",
         "altEn": "Tandara Lovrić family tomb – right section",
-        "captionEn": "Tandara Lovrić family tomb – right section"
+        "captionEn": "Tandara Lovrić family tomb – right section",
+        "captionDe": "Familiengrab Tandara Lovrić – rechter Teil",
+        "altDe": "Familiengrab Tandara Lovrić – rechter Teil"
       }
     ],
     "2.3.4.1-SP-1": [
@@ -549,7 +624,9 @@
         "alt": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "caption": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "altEn": "Tandara Lovrić family tomb – left section",
-        "captionEn": "Tandara Lovrić family tomb – left section"
+        "captionEn": "Tandara Lovrić family tomb – left section",
+        "captionDe": "Familiengrab Tandara Lovrić – linker Teil",
+        "altDe": "Familiengrab Tandara Lovrić – linker Teil"
       }
     ],
     "2.3.4.1.3.1.3-SP-1": [
@@ -558,7 +635,9 @@
         "alt": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "caption": "Obiteljska grobnica Tandara Lovrić – lijevi dio",
         "altEn": "Tandara Lovrić family tomb – left section",
-        "captionEn": "Tandara Lovrić family tomb – left section"
+        "captionEn": "Tandara Lovrić family tomb – left section",
+        "captionDe": "Familiengrab Tandara Lovrić – linker Teil",
+        "altDe": "Familiengrab Tandara Lovrić – linker Teil"
       }
     ],
     "3.1.1.2.8.1-K1": [
@@ -567,7 +646,9 @@
         "alt": "Slava Josipova",
         "caption": "Slava Josipova",
         "altEn": "Slava, daughter of Josip",
-        "captionEn": "Slava, daughter of Josip"
+        "captionEn": "Slava, daughter of Josip",
+        "captionDe": "Slava, Tochter von Josip",
+        "altDe": "Slava, Tochter von Josip"
       }
     ],
     "3.1.1.2.8.1.1-SP-1": [
@@ -599,7 +680,9 @@
         "alt": "Ivan Stipanov",
         "caption": "Ivan Stipanov",
         "altEn": "Ivan, son of Stipan",
-        "captionEn": "Ivan, son of Stipan"
+        "captionEn": "Ivan, son of Stipan",
+        "captionDe": "Ivan, Sohn von Stipan",
+        "altDe": "Ivan, Sohn von Stipan"
       }
     ]
   },
@@ -794,14 +877,18 @@
         "alt": "Ante Vlade Ivanov",
         "caption": "Ante Vlade Ivanov",
         "altEn": "Ante Vlade, son of Ivan",
-        "captionEn": "Ante Vlade, son of Ivan"
+        "captionEn": "Ante Vlade, son of Ivan",
+        "captionDe": "Ante Vlade, Sohn von Ivan",
+        "altDe": "Ante Vlade, Sohn von Ivan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/antevlade2.jpg",
         "alt": "Ante Vlade Ivanov – druga fotografija",
         "caption": "Ante Vlade Ivanov",
         "altEn": "Ante Vlade, son of Ivan – second photograph",
-        "captionEn": "Ante Vlade, son of Ivan"
+        "captionEn": "Ante Vlade, son of Ivan",
+        "captionDe": "Ante Vlade, Sohn von Ivan",
+        "altDe": "Ante Vlade, Sohn von Ivan"
       }
     ],
     "2.3.4.1.1.1.2.1": [
@@ -810,14 +897,18 @@
         "alt": "Ivan Mirkov",
         "caption": "Ivan Mirkov",
         "altEn": "Ivan, son of Mirko",
-        "captionEn": "Ivan, son of Mirko"
+        "captionEn": "Ivan, son of Mirko",
+        "captionDe": "Ivan, Sohn von Mirko",
+        "altDe": "Ivan, Sohn von Mirko"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/ivanmirkov2.jpg",
         "alt": "Ivan Mirkov",
         "caption": "Ivan Mirkov",
         "altEn": "Ivan, son of Mirko",
-        "captionEn": "Ivan, son of Mirko"
+        "captionEn": "Ivan, son of Mirko",
+        "captionDe": "Ivan, Sohn von Mirko",
+        "altDe": "Ivan, Sohn von Mirko"
       }
     ],
     "4.1.1.1.2.1.1.1": [
@@ -833,7 +924,9 @@
         "alt": "Marijan Josipov",
         "caption": "Marijan Josipov sa braćom i sestrom",
         "altEn": "Marijan Josipov",
-        "captionEn": "Marijan Josipov with his brothers and sister"
+        "captionEn": "Marijan Josipov with his brothers and sister",
+        "captionDe": "Marijan Josipov mit seinen Brüdern und seiner Schwester",
+        "altDe": "Marijan Josipov mit seinen Brüdern und seiner Schwester"
       }
     ],
     "4.1.1.1.2.1.1-K1": [
@@ -881,7 +974,9 @@
         "alt": "Kristijan i Ante",
         "caption": "Kristijan i Ante",
         "altEn": "Kristijan and Ante",
-        "captionEn": "Kristijan and Ante"
+        "captionEn": "Kristijan and Ante",
+        "captionDe": "Kristijan und Ante",
+        "altDe": "Kristijan und Ante"
       }
     ],
     "2.3.4.1.1.5.2.2": [
@@ -908,7 +1003,9 @@
         "alt": "Ante Marijanov",
         "caption": "Ante Marijanov",
         "altEn": "Ante, son of Marijan",
-        "captionEn": "Ante, son of Marijan"
+        "captionEn": "Ante, son of Marijan",
+        "captionDe": "Ante, Sohn von Marijan",
+        "altDe": "Ante, Sohn von Marijan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/mirjanaantina.jpg",
@@ -926,14 +1023,18 @@
         "alt": "Dinko Marijanov",
         "caption": "Dinko Marijanov",
         "altEn": "Dinko, son of Marijan",
-        "captionEn": "Dinko, son of Marijan"
+        "captionEn": "Dinko, son of Marijan",
+        "captionDe": "Dinko, Sohn von Marijan",
+        "altDe": "Dinko, Sohn von Marijan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/dinko-marijanov1.jpg",
         "alt": "Dinko Marijanov",
         "caption": "Dinko Marijanov",
         "altEn": "Dinko, son of Marijan",
-        "captionEn": "Dinko, son of Marijan"
+        "captionEn": "Dinko, son of Marijan",
+        "captionDe": "Dinko, Sohn von Marijan",
+        "altDe": "Dinko, Sohn von Marijan"
       }
     ],
     "4.1.1.4.4.1.2-SP-1": [
@@ -958,7 +1059,9 @@
         "alt": "Matija rođ. Bilobrk",
         "caption": "Matija rođ. Bilobrk",
         "altEn": "Matija, née Bilobrk",
-        "captionEn": "Matija, née Bilobrk"
+        "captionEn": "Matija, née Bilobrk",
+        "captionDe": "Matija, geb. Bilobrk",
+        "altDe": "Matija, geb. Bilobrk"
       }
     ],
     "4.1.1.4.4.4": [
@@ -985,7 +1088,9 @@
         "alt": "Dario Matin",
         "caption": "Dario Matin",
         "altEn": "Dario, son of Mate",
-        "captionEn": "Dario, son of Mate"
+        "captionEn": "Dario, son of Mate",
+        "captionDe": "Dario, Sohn von Mate",
+        "altDe": "Dario, Sohn von Mate"
       }
     ],
     "4.1.1.4.5": [
@@ -994,7 +1099,9 @@
         "alt": "Dragica Nikolina",
         "caption": "Dragica Nikolina (★ 1937. – ✝ 2015.)",
         "altEn": "Dragica Nikolina",
-        "captionEn": "Dragica Nikolina (★ 1937 – ✝ 2015)"
+        "captionEn": "Dragica Nikolina (★ 1937 – ✝ 2015)",
+        "captionDe": "Dragica Nikolina (★ 1937 – ✝ 2015)",
+        "altDe": "Dragica Nikolina (★ 1937 – ✝ 2015)"
       }
     ],
     "3.1.1.1.2.1": [
@@ -1003,21 +1110,27 @@
         "alt": "Putovnica Mirka Markova iz 1939.",
         "caption": "Putovnica iz 1939.",
         "altEn": "Mirko Markov’s passport from 1939",
-        "captionEn": "Passport from 1939"
+        "captionEn": "Passport from 1939",
+        "captionDe": "Reisepass von 1939",
+        "altDe": "Reisepass von 1939"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov2.jpg",
         "alt": "Izvod iz matične knjige umrlih za Mirka Markova",
         "caption": "Izvod iz matične knjige umrlih",
         "altEn": "Death register extract for Mirko Markov",
-        "captionEn": "Death register extract"
+        "captionEn": "Death register extract",
+        "captionDe": "Auszug aus dem Sterberegister",
+        "altDe": "Auszug aus dem Sterberegister"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov3.jpg",
         "alt": "Izvorna osmrtnica Mirka Markova",
         "caption": "Izvorna osmrtnica",
         "altEn": "Original death notice for Mirko Markov",
-        "captionEn": "Original death notice"
+        "captionEn": "Original death notice",
+        "captionDe": "Todesanzeige im Original",
+        "altDe": "Todesanzeige im Original"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mirkomarkov4.jpg",
@@ -1048,22 +1161,28 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/daliborovaobitelj.jpg",
         "alt": "Obitelj Dalibora Milanova",
         "caption": "Obitelj Dalibora Milanova",
-        "altEn": "Obitelj Dalibora Milanova",
-        "captionEn": "Obitelj Dalibora Milanova"
+        "altEn": "Dalibor Milanov’s family",
+        "captionEn": "Dalibor Milanov’s family",
+        "captionDe": "Dalibor Familie von Milanov",
+        "altDe": "Dalibor Familie von Milanov"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/amela4.jpg",
         "alt": "Dalibor i Amela",
         "caption": "Dalibor i Amela",
         "altEn": "Dalibor and Amela",
-        "captionEn": "Dalibor and Amela"
+        "captionEn": "Dalibor and Amela",
+        "captionDe": "Dalibor und Amela",
+        "altDe": "Dalibor und Amela"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/amela2.jpg",
         "alt": "Dalibor i Amela na Trebeviću",
         "caption": "Dalibor i Amela na Trebeviću",
         "altEn": "Dalibor and Amela on Trebević",
-        "captionEn": "Dalibor and Amela on Trebević"
+        "captionEn": "Dalibor and Amela on Trebević",
+        "captionDe": "Dalibor und Amela auf dem Trebević",
+        "altDe": "Dalibor und Amela auf dem Trebević"
       }
     ],
     "3.1.1.1.2.1.1.2-SP-1": [
@@ -1079,7 +1198,9 @@
         "alt": "Amela Tandara sa suprugom Daliborom Tandarom",
         "caption": "Amela Tandara sa suprugom Daliborom Tandarom",
         "altEn": "Amela Tandara with her husband Dalibor Tandara",
-        "captionEn": "Amela Tandara with her husband Dalibor Tandara"
+        "captionEn": "Amela Tandara with her husband Dalibor Tandara",
+        "captionDe": "Amela Tandara mit ihrem Ehemann Dalibor Tandara",
+        "altDe": "Amela Tandara mit ihrem Ehemann Dalibor Tandara"
       }
     ],
     "3.1.1.1.2.1.1.2.1": [
@@ -1095,7 +1216,9 @@
         "alt": "Damir i Tea Tandara s ocem Daliborom Tandarom",
         "caption": "Damir i Tea Tandara s ocem Daliborom Tandarom",
         "altEn": "Damir and Tea Tandara with their father Dalibor Tandara",
-        "captionEn": "Damir and Tea Tandara with their father Dalibor Tandara"
+        "captionEn": "Damir and Tea Tandara with their father Dalibor Tandara",
+        "captionDe": "Damir und Tea Tandara mit ihrem Vater Dalibor Tandara",
+        "altDe": "Damir und Tea Tandara mit ihrem Vater Dalibor Tandara"
       }
     ],
     "3.1.1.1.2.1.1.2-K1": [
@@ -1104,7 +1227,9 @@
         "alt": "Tea Tandara s ocem Daliborom Tandarom",
         "caption": "Tea Tandara s ocem Daliborom Tandarom",
         "altEn": "Tea Tandara with her father Dalibor Tandara",
-        "captionEn": "Tea Tandara with her father Dalibor Tandara"
+        "captionEn": "Tea Tandara with her father Dalibor Tandara",
+        "captionDe": "Tea Tandara mit ihrem Vater Dalibor Tandara",
+        "altDe": "Tea Tandara mit ihrem Vater Dalibor Tandara"
       }
     ],
     "3.1.1.1.4.1.1": [
@@ -1122,7 +1247,9 @@
         "alt": "Nikola Marijanov i Marija Lukić",
         "caption": "Nikola Marijanov (1939.–2018.) i Marija Lukić (1939.–2021.)",
         "altEn": "Nikola Marijanov and Marija Lukić",
-        "captionEn": "Nikola Marijanov (1939–2018) and Marija Lukić (1939–2021)"
+        "captionEn": "Nikola Marijanov (1939–2018) and Marija Lukić (1939–2021)",
+        "captionDe": "Nikola Marijanov (1939–2018) und Marija Lukić (1939–2021)",
+        "altDe": "Nikola Marijanov (1939–2018) und Marija Lukić (1939–2021)"
       }
     ],
     "3.1.1.1.4.1.1.1": [
@@ -1131,21 +1258,27 @@
         "alt": "Vlade Nikolin (1970.–)",
         "caption": "Vlade Nikolin (1970.–)",
         "altEn": "Vlade Nikolin (1970–)",
-        "captionEn": "Vlade Nikolin (1970–)"
+        "captionEn": "Vlade Nikolin (1970–)",
+        "captionDe": "Vlade Nikolin (1970–)",
+        "altDe": "Vlade Nikolin (1970–)"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vladenikolin1.jpg",
         "alt": "Vlade Nikolin (1970.–)",
         "caption": "Vlade Nikolin (1970.–)",
         "altEn": "Vlade Nikolin (1970–)",
-        "captionEn": "Vlade Nikolin (1970–)"
+        "captionEn": "Vlade Nikolin (1970–)",
+        "captionDe": "Vlade Nikolin (1970–)",
+        "altDe": "Vlade Nikolin (1970–)"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vladesilvana.jpg",
         "alt": "Vlade i Silvana",
         "caption": "Vlade i Silvana",
-        "altEn": "Vlade i Silvana",
-        "captionEn": "Vlade i Silvana"
+        "altEn": "Vlade and Silvana",
+        "captionEn": "Vlade and Silvana",
+        "captionDe": "Vlade und Silvana",
+        "altDe": "Vlade und Silvana"
       }
     ],
     "3.1.1.1.4.2": [
@@ -1154,7 +1287,9 @@
         "alt": "Anđa rođ. Kovač",
         "caption": "Anđa rođ. Kovač",
         "altEn": "Anđa née Kovač",
-        "captionEn": "Anđa née Kovač"
+        "captionEn": "Anđa née Kovač",
+        "captionDe": "Anđa geb. Kovač",
+        "altDe": "Anđa geb. Kovač"
       }
     ],
     "3.1.1.2.1.2.3.1": [
@@ -1193,17 +1328,24 @@
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijanivanov1.jpg",
         "alt": "Marijan Ivanov i supruga Dragana",
-        "caption": "Marijan Ivanov i supruga Dragana"
+        "caption": "Marijan Ivanov i supruga Dragana",
+        "captionEn": "Marijan Ivanov and wife Dragana",
+        "captionDe": "Marijan Ivanov und seine Ehefrau Dragana",
+        "altDe": "Marijan Ivanov und seine Ehefrau Dragana"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijan%C4%911.jpg",
         "altEn": "Marijan Ivanov",
-        "captionEn": "Marijan Ivanov"
+        "captionEn": "Marijan Ivanov",
+        "captionDe": "Marijan Ivanov",
+        "altDe": "Marijan Ivanov"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijan%C4%912.jpg",
         "altEn": "Marijan Ivanov and wife Dragana",
-        "captionEn": "Marijan Ivanov and wife Dragana"
+        "captionEn": "Marijan Ivanov and wife Dragana",
+        "captionDe": "Marijan Ivanov und seine Ehefrau Dragana",
+        "altDe": "Marijan Ivanov und seine Ehefrau Dragana"
       }
     ],
     "3.1.1.2.7.3.1.1": [
@@ -1219,14 +1361,18 @@
         "alt": "Ljerka i Yamaha",
         "caption": "Ljerka i Yamaha",
         "altEn": "Ljerka and Yamaha",
-        "captionEn": "Ljerka and Yamaha"
+        "captionEn": "Ljerka and Yamaha",
+        "captionDe": "Ljerka und Yamaha",
+        "altDe": "Ljerka und Yamaha"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ljerka2.jpg",
         "alt": "Ljerka Križanova",
         "caption": "Ljerka Križanova",
         "altEn": "Ljerka, Križan’s wife",
-        "captionEn": "Ljerka, Križan’s wife"
+        "captionEn": "Ljerka, Križan’s wife",
+        "captionDe": "Ljerka, Ehefrau von Križan",
+        "altDe": "Ljerka, Ehefrau von Križan"
       }
     ],
     "3.1.1.2.7.3.1.1.1": [
@@ -1242,14 +1388,18 @@
         "alt": "Toni i supruga Nada",
         "caption": "Toni i supruga Nada",
         "altEn": "Toni and wife Nada",
-        "captionEn": "Toni and wife Nada"
+        "captionEn": "Toni and wife Nada",
+        "captionDe": "Toni und seine Ehefrau Nada",
+        "altDe": "Toni und seine Ehefrau Nada"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/tonidjeca.jpg",
         "alt": "Toni, Magdalena i Filip",
         "caption": "Toni, Magdalena i Filip",
         "altEn": "Toni, Magdalena and Filip",
-        "captionEn": "Toni, Magdalena and Filip"
+        "captionEn": "Toni, Magdalena and Filip",
+        "captionDe": "Toni, Magdalena und Filip",
+        "altDe": "Toni, Magdalena und Filip"
       }
     ],
     "3.1.1.2.7.3.1.1.1.1": [
@@ -1258,14 +1408,18 @@
         "alt": "Filip i Magdalena",
         "caption": "Filip i Magdalena",
         "altEn": "Filip and Magdalena",
-        "captionEn": "Filip and Magdalena"
+        "captionEn": "Filip and Magdalena",
+        "captionDe": "Filip und Magdalena",
+        "altDe": "Filip und Magdalena"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/filipveronika.jpg",
         "alt": "Filip i Veronika",
         "caption": "Filip i Veronika",
         "altEn": "Filip and Veronika",
-        "captionEn": "Filip and Veronika"
+        "captionEn": "Filip and Veronika",
+        "captionDe": "Filip und Veronika",
+        "altDe": "Filip und Veronika"
       }
     ],
     "3.1.1.2.7.3.1.1.1-K1": [
@@ -1274,7 +1428,9 @@
         "alt": "Veronika Tonijeva",
         "caption": "Veronika Tonijeva",
         "altEn": "Veronika, daughter of Toni",
-        "captionEn": "Veronika, daughter of Toni"
+        "captionEn": "Veronika, daughter of Toni",
+        "captionDe": "Veronika, Tochter von Toni",
+        "altDe": "Veronika, Tochter von Toni"
       }
     ],
     "3.1.1.2.7.3.1.1.1-K2": [
@@ -1283,14 +1439,18 @@
         "alt": "Magdalena Tonijeva",
         "caption": "Magdalena Tonijeva",
         "altEn": "Magdalena, daughter of Toni",
-        "captionEn": "Magdalena, daughter of Toni"
+        "captionEn": "Magdalena, daughter of Toni",
+        "captionDe": "Magdalena, Tochter von Toni",
+        "altDe": "Magdalena, Tochter von Toni"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/magdalena.jpg",
         "alt": "Magdalena Tonijeva",
         "caption": "Magdalena Tonijeva",
         "altEn": "Magdalena, daughter of Toni",
-        "captionEn": "Magdalena, daughter of Toni"
+        "captionEn": "Magdalena, daughter of Toni",
+        "captionDe": "Magdalena, Tochter von Toni",
+        "altDe": "Magdalena, Tochter von Toni"
       }
     ],
     "3.1.1.2.7.3.1.1.2": [
@@ -1308,21 +1468,27 @@
         "alt": "Josip Jurin i Anica rođ. Dragun",
         "caption": "Josip Jurin i Anica rođ. Dragun",
         "altEn": "Josip Jurin and Anica née Dragun",
-        "captionEn": "Josip Jurin and Anica née Dragun"
+        "captionEn": "Josip Jurin and Anica née Dragun",
+        "captionDe": "Josip Jurin und Anica geb. Dragun",
+        "altDe": "Josip Jurin und Anica geb. Dragun"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-02.jpg",
         "alt": "Dijagram potomaka Josipa Jurina",
         "caption": "Dijagram potomaka Josipa Jurina",
         "altEn": "Diagram of Josip Jurin's descendants",
-        "captionEn": "Diagram of Josip Jurin's descendants"
+        "captionEn": "Diagram of Josip Jurin's descendants",
+        "captionDe": "Stammbaum der Nachkommen von Josip Jurin",
+        "altDe": "Stammbaum der Nachkommen von Josip Jurin"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-03.jpg",
         "alt": "Obiteljska grobnica Josipa Jurina",
         "caption": "Obiteljska grobnica Josipa Jurina",
         "altEn": "Josip Jurin’s family tomb",
-        "captionEn": "Josip Jurin’s family tomb"
+        "captionEn": "Josip Jurin’s family tomb",
+        "captionDe": "Familiengrab von Josip Jurin",
+        "altDe": "Familiengrab von Josip Jurin"
       }
     ],
     "3.1.1.2.8.1.1": [
@@ -1468,7 +1634,9 @@
         "alt": "Ruža rođ. Kosić – obiteljska fotografija",
         "caption": "Ruža rođ. Kosić – obiteljska fotografija",
         "altEn": "Ruža née Kosić – family photograph",
-        "captionEn": "Ruža née Kosić – family photograph"
+        "captionEn": "Ruža née Kosić – family photograph",
+        "captionDe": "Ruža geb. Kosić – Familienfoto",
+        "altDe": "Ruža geb. Kosić – Familienfoto"
       }
     ],
     "3.1.1.2.8.1.1.1.1": [
@@ -1668,7 +1836,9 @@
         "alt": "Milan Josipov i Slavka rođ. Budimir",
         "caption": "Milan Josipov i Slavka rođ. Budimir",
         "altEn": "Milan Josipov and Slavka née Budimir",
-        "captionEn": "Milan Josipov and Slavka née Budimir"
+        "captionEn": "Milan Josipov and Slavka née Budimir",
+        "captionDe": "Milan Josipov und Slavka geb. Budimir",
+        "altDe": "Milan Josipov und Slavka geb. Budimir"
       }
     ],
     "3.1.1.2.8.1.2-K2": [
@@ -1695,21 +1865,27 @@
         "alt": "Ivan Milanov",
         "caption": "Ivan Milanov",
         "altEn": "Ivan, son of Milan",
-        "captionEn": "Ivan, son of Milan"
+        "captionEn": "Ivan, son of Milan",
+        "captionDe": "Ivan, Sohn von Milan",
+        "altDe": "Ivan, Sohn von Milan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-03.jpg",
         "alt": "Ivan Milanov",
         "caption": "Ivan Milanov",
         "altEn": "Ivan, son of Milan",
-        "captionEn": "Ivan, son of Milan"
+        "captionEn": "Ivan, son of Milan",
+        "captionDe": "Ivan, Sohn von Milan",
+        "altDe": "Ivan, Sohn von Milan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2.2-02.jpg",
         "alt": "Ivan Milanov",
         "caption": "Ivan Milanov",
         "altEn": "Ivan, son of Milan",
-        "captionEn": "Ivan, son of Milan"
+        "captionEn": "Ivan, son of Milan",
+        "captionDe": "Ivan, Sohn von Milan",
+        "altDe": "Ivan, Sohn von Milan"
       }
     ],
     "3.1.1.2.8.1.2.2-K1": [
@@ -1718,7 +1894,9 @@
         "alt": "Natalija Ivanova",
         "caption": "Natalija Ivanova",
         "altEn": "Natalija, daughter of Ivan",
-        "captionEn": "Natalija, daughter of Ivan"
+        "captionEn": "Natalija, daughter of Ivan",
+        "captionDe": "Natalija, Tochter von Ivan",
+        "altDe": "Natalija, Tochter von Ivan"
       }
     ],
     "3.1.1.2.8.1-K2": [
@@ -1727,7 +1905,9 @@
         "alt": "Mara Josipova",
         "caption": "Mara Josipova",
         "altEn": "Mara, daughter of Josip",
-        "captionEn": "Mara, daughter of Josip"
+        "captionEn": "Mara, daughter of Josip",
+        "captionDe": "Mara, Tochter von Josip",
+        "altDe": "Mara, Tochter von Josip"
       }
     ],
     "3.1.1.2.8.1-K3": [
@@ -1736,7 +1916,9 @@
         "alt": "Neda Josipova",
         "caption": "Neda Josipova",
         "altEn": "Neda, daughter of Josip",
-        "captionEn": "Neda, daughter of Josip"
+        "captionEn": "Neda, daughter of Josip",
+        "captionDe": "Neda, Tochter von Josip",
+        "altDe": "Neda, Tochter von Josip"
       }
     ],
     "3.1.1.2.8.1-K4": [
@@ -1745,21 +1927,27 @@
         "alt": "Matija Josipova",
         "caption": "Matija Josipova",
         "altEn": "Matija, daughter of Josip",
-        "captionEn": "Matija, daughter of Josip"
+        "captionEn": "Matija, daughter of Josip",
+        "captionDe": "Matija, Tochter von Josip",
+        "altDe": "Matija, Tochter von Josip"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-K4-02.jpg",
         "alt": "Matija sa obitelji",
         "caption": "Matija sa obitelji",
         "altEn": "Matija with her family",
-        "captionEn": "Matija with her family"
+        "captionEn": "Matija with her family",
+        "captionDe": "Matija mit ihrer Familie",
+        "altDe": "Matija mit ihrer Familie"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/matija-budimir.png",
         "alt": "Matija s obitelji",
         "caption": "Matija s obitelji",
         "altEn": "Matija with her family",
-        "captionEn": "Matija with her family"
+        "captionEn": "Matija with her family",
+        "captionDe": "Matija mit ihrer Familie",
+        "altDe": "Matija mit ihrer Familie"
       }
     ],
     "3.1.2.1.1.1.1": [
@@ -1768,7 +1956,9 @@
         "alt": "Ivan Marijanov (1939.–2025.)",
         "caption": "Ivan Marijanov (1939.–2025.)",
         "altEn": "Ivan Marijanov (1939–2025)",
-        "captionEn": "Ivan Marijanov (1939–2025)"
+        "captionEn": "Ivan Marijanov (1939–2025)",
+        "captionDe": "Ivan Marijanov (1939–2025)",
+        "altDe": "Ivan Marijanov (1939–2025)"
       }
     ],
     "3.1.2.1.1.1.2.1": [
@@ -1793,28 +1983,36 @@
         "alt": "Ante i supruga Valentina",
         "caption": "Ante i supruga Valentina",
         "altEn": "Ante and wife Valentina",
-        "captionEn": "Ante and wife Valentina"
+        "captionEn": "Ante and wife Valentina",
+        "captionDe": "Ante und seine Ehefrau Valentina",
+        "altDe": "Ante und seine Ehefrau Valentina"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/antetucic3.jpg",
         "alt": "Ante i njegova obitelj",
         "caption": "Ante i njegova obitelj",
         "altEn": "Ante and his family",
-        "captionEn": "Ante and his family"
+        "captionEn": "Ante and his family",
+        "captionDe": "Ante und seine Familie",
+        "altDe": "Ante und seine Familie"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/antetucic4.jpg",
         "alt": "Ante i Valentina",
         "caption": "Ante i Valentina",
         "altEn": "Ante and Valentina",
-        "captionEn": "Ante and Valentina"
+        "captionEn": "Ante and Valentina",
+        "captionDe": "Ante und Valentina",
+        "altDe": "Ante und Valentina"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/antetucic5.jpg",
         "alt": "Valentina rođ. Jureša",
         "caption": "Valentina rođ. Jureša",
         "altEn": "Valentina née Jureša",
-        "captionEn": "Valentina née Jureša"
+        "captionEn": "Valentina née Jureša",
+        "captionDe": "Valentina geb. Jureša",
+        "altDe": "Valentina geb. Jureša"
       }
     ],
     "3.1.2.5.2.1.1": [
@@ -1823,7 +2021,9 @@
         "alt": "Mirko i sinovi Ivan i Josip",
         "caption": "Mirko i sinovi Ivan i Josip",
         "altEn": "Mirko and sons Ivan and Josip",
-        "captionEn": "Mirko and sons Ivan and Josip"
+        "captionEn": "Mirko and sons Ivan and Josip",
+        "captionDe": "Mirko und seine Söhne Ivan und Josip",
+        "altDe": "Mirko und seine Söhne Ivan und Josip"
       }
     ],
     "3.1.2.5.2.1.1.1": [
@@ -1839,7 +2039,9 @@
         "alt": "Ivan i supruga",
         "caption": "Ivan i supruga",
         "altEn": "Ivan and wife",
-        "captionEn": "Ivan and wife"
+        "captionEn": "Ivan and wife",
+        "captionDe": "Ivan und seine Ehefrau",
+        "altDe": "Ivan und seine Ehefrau"
       }
     ],
     "3.1.2.5.2.1.1.2": [
@@ -1855,14 +2057,18 @@
         "alt": "Sara i Josip",
         "caption": "Sara i Josip",
         "altEn": "Sara and Josip",
-        "captionEn": "Sara and Josip"
+        "captionEn": "Sara and Josip",
+        "captionDe": "Sara und Josip",
+        "altDe": "Sara und Josip"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/josipisara3.jpg",
         "alt": "Josipova obitelj",
         "caption": "Josipova obitelj",
         "altEn": "Josip’s family",
-        "captionEn": "Josip’s family"
+        "captionEn": "Josip’s family",
+        "captionDe": "Familie von Josip",
+        "altDe": "Familie von Josip"
       }
     ],
     "3.1.2.5.4.1.2": [
@@ -1949,8 +2155,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ivandarkov1.jpg",
         "alt": "Ivanova obitelj",
         "caption": "Ivanova obitelj",
-        "altEn": "Ivanova obitelj",
-        "captionEn": "Ivanova obitelj"
+        "altEn": "Ivan’s family",
+        "captionEn": "Ivan’s family",
+        "captionDe": "Familie von Ivan",
+        "altDe": "Familie von Ivan"
       }
     ],
     "3.3.1.2.1.3.1.1.1": [
@@ -1966,7 +2174,9 @@
         "alt": "Ivica i Vesna",
         "caption": "Ivica i Vesna",
         "altEn": "Ivica and Vesna",
-        "captionEn": "Ivica and Vesna"
+        "captionEn": "Ivica and Vesna",
+        "captionDe": "Ivica und Vesna",
+        "altDe": "Ivica und Vesna"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mija.jpg",
@@ -1998,7 +2208,9 @@
         "alt": "Zoran Mijin",
         "caption": "Zoran Mijin",
         "altEn": "Zoran, son of Mijo",
-        "captionEn": "Zoran, son of Mijo"
+        "captionEn": "Zoran, son of Mijo",
+        "captionDe": "Zoran, Sohn von Mijo",
+        "altDe": "Zoran, Sohn von Mijo"
       }
     ],
     "3.3.1.2.1.3.1.2": [
@@ -2007,7 +2219,9 @@
         "alt": "Ante i supruga Vesna rođ. Topalušić",
         "caption": "Ante i supruga Vesna rođ. Topalušić",
         "altEn": "Ante and his wife Vesna, née Topalušić",
-        "captionEn": "Ante and his wife Vesna, née Topalušić"
+        "captionEn": "Ante and his wife Vesna, née Topalušić",
+        "captionDe": "Ante und seine Ehefrau Vesna, geb. Topalušić",
+        "altDe": "Ante und seine Ehefrau Vesna, geb. Topalušić"
       }
     ],
     "3.3.1.2.1.3.1.3": [
@@ -2039,7 +2253,9 @@
         "alt": "Kristijan Milanov",
         "caption": "Kristijan Milanov",
         "altEn": "Kristijan, son of Milan",
-        "captionEn": "Kristijan, son of Milan"
+        "captionEn": "Kristijan, son of Milan",
+        "captionDe": "Kristijan, Sohn von Milan",
+        "altDe": "Kristijan, Sohn von Milan"
       }
     ],
     "3.3.1.2.1.3.1.3.2": [
@@ -2055,7 +2271,9 @@
         "alt": "Antonio i supruga Romana",
         "caption": "Antonio i supruga Romana",
         "altEn": "Antonio and wife Romana",
-        "captionEn": "Antonio and wife Romana"
+        "captionEn": "Antonio and wife Romana",
+        "captionDe": "Antonio und seine Ehefrau Romana",
+        "altDe": "Antonio und seine Ehefrau Romana"
       }
     ],
     "3.3.1.2.1.3.1.3.3": [
@@ -2071,7 +2289,9 @@
         "alt": "Dino i supruga Martina",
         "caption": "Dino i supruga Martina",
         "altEn": "Dino and wife Martina",
-        "captionEn": "Dino and wife Martina"
+        "captionEn": "Dino and wife Martina",
+        "captionDe": "Dino und seine Ehefrau Martina",
+        "altDe": "Dino und seine Ehefrau Martina"
       }
     ],
     "3.3.1.2.1.3.1.3-K1": [
@@ -2096,14 +2316,18 @@
         "alt": "Brigita — Zdravkova supruga",
         "caption": "Brigita — Zdravkova supruga",
         "altEn": "Brigita — Zdravko’s wife",
-        "captionEn": "Brigita — Zdravko’s wife"
+        "captionEn": "Brigita — Zdravko’s wife",
+        "captionDe": "Brigita — Ehefrau von Zdravko",
+        "altDe": "Brigita — Ehefrau von Zdravko"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/zdravkovaobitel.jpg",
         "alt": "Zdravkova obitelj",
         "caption": "Zdravkova obitelj",
         "altEn": "Zdravko’s family",
-        "captionEn": "Zdravko’s family"
+        "captionEn": "Zdravko’s family",
+        "captionDe": "Familie von Zdravko",
+        "altDe": "Familie von Zdravko"
       }
     ],
     "3.3.1.2.1.3.1.4-K1": [
@@ -2158,7 +2382,9 @@
         "alt": "Rosa Milanova rođ. Tandara",
         "caption": "Rosa Milanova rođ. Tandara",
         "altEn": "Rosa Milanova née Tandara",
-        "captionEn": "Rosa Milanova née Tandara"
+        "captionEn": "Rosa Milanova née Tandara",
+        "captionDe": "Rosa Milanova geb. Tandara",
+        "altDe": "Rosa Milanova geb. Tandara"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/rosamilanova1.jpg",
@@ -2176,14 +2402,18 @@
         "alt": "Ivana Željkova",
         "caption": "Ivana Željkova",
         "altEn": "Ivana, daughter of Željko",
-        "captionEn": "Ivana, daughter of Željko"
+        "captionEn": "Ivana, daughter of Željko",
+        "captionDe": "Ivana, Tochter von Željko",
+        "altDe": "Ivana, Tochter von Željko"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ivanaeva2.jpg",
         "alt": "Eva od Ivane",
         "caption": "Eva od Ivane",
         "altEn": "Eva, daughter of Ivana",
-        "captionEn": "Eva, daughter of Ivana"
+        "captionEn": "Eva, daughter of Ivana",
+        "captionDe": "Eva, Tochter von Ivana",
+        "altDe": "Eva, Tochter von Ivana"
       }
     ],
     "3.3.1.2.1.3.2.2": [
@@ -2201,7 +2431,9 @@
         "alt": "Goran Draganov",
         "caption": "Goran Draganov i supruga · 3.3.1.2.1.3.2.2.1",
         "altEn": "Goran Draganov",
-        "captionEn": "Goran Draganov and wife · 3.3.1.2.1.3.2.2.1"
+        "captionEn": "Goran Draganov and wife · 3.3.1.2.1.3.2.2.1",
+        "captionDe": "Goran Draganov und seine Ehefrau · 3.3.1.2.1.3.2.2.1",
+        "altDe": "Goran Draganov und seine Ehefrau · 3.3.1.2.1.3.2.2.1"
       }
     ],
     "3.3.1.2.1.4.1.1-K1": [
@@ -2228,7 +2460,9 @@
         "alt": "Zlata rođ. Vučemil",
         "caption": "Zlata rođ. Vučemil",
         "altEn": "Zlata née Vučemil",
-        "captionEn": "Zlata née Vučemil"
+        "captionEn": "Zlata née Vučemil",
+        "captionDe": "Zlata geb. Vučemil",
+        "altDe": "Zlata geb. Vučemil"
       }
     ],
     "3.3.1.2.1.4.4.1": [
@@ -2252,8 +2486,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vanjinirod.jpg",
         "alt": "Željko Matin i supruga Ankica r. Šitum",
         "caption": "Željko Matin i supruga Ankica r. Šitum",
-        "altEn": "Željko Matin i supruga Ankica r. Šitum",
-        "captionEn": "Željko Matin i supruga Ankica r. Šitum"
+        "altEn": "Željko Matin and wife Ankica née Šitum",
+        "captionEn": "Željko Matin and wife Ankica née Šitum",
+        "captionDe": "Željko Matin und seine Ehefrau Ankica geb. Šitum",
+        "altDe": "Željko Matin und seine Ehefrau Ankica geb. Šitum"
       }
     ],
     "3.3.1.2.1.4.5.1.1": [
@@ -2277,8 +2513,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vanja2.jpg",
         "alt": "Vanjina obitelj",
         "caption": "Vanjina obitelj",
-        "altEn": "Vanjina obitelj",
-        "captionEn": "Vanjina obitelj"
+        "altEn": "Vanja’s family",
+        "captionEn": "Vanja’s family",
+        "captionDe": "Familie von Vanja",
+        "altDe": "Familie von Vanja"
       }
     ],
     "3.3.1.2.1.4.5.1.2-K2": [
@@ -2287,7 +2525,9 @@
         "alt": "Sonja Vanjina",
         "caption": "Sonja Vanjina",
         "altEn": "Sonja Lynn",
-        "captionEn": "Sonja Lynn"
+        "captionEn": "Sonja Lynn",
+        "captionDe": "Sonja Lynn",
+        "altDe": "Sonja Lynn"
       }
     ],
     "3.3.1.2.1.4.5.1.2.1": [
@@ -2296,7 +2536,9 @@
         "alt": "Christian Ivan Vanjin",
         "caption": "Christian Ivan Vanjin",
         "altEn": "Christian Ivan",
-        "captionEn": "Christian Ivan"
+        "captionEn": "Christian Ivan",
+        "captionDe": "Christian Ivan",
+        "altDe": "Christian Ivan"
       }
     ],
     "3.3.1.2.1.4.5.1.2-SP-1": [
@@ -2305,7 +2547,9 @@
         "alt": "Christa rođ. Gates",
         "caption": "Christa rođ. Gates",
         "altEn": "Christa née Gates",
-        "captionEn": "Christa née Gates"
+        "captionEn": "Christa née Gates",
+        "captionDe": "Christa geb. Gates",
+        "altDe": "Christa geb. Gates"
       }
     ],
     "2.3.1.2.3.3.1": [
@@ -2332,7 +2576,9 @@
         "alt": "Dino Ivanov i Matilda Dinova",
         "caption": "Dino Ivanov i Matilda Dinova",
         "altEn": "Dino Ivanov and Matilda Dinova",
-        "captionEn": "Dino Ivanov and Matilda Dinova"
+        "captionEn": "Dino Ivanov and Matilda Dinova",
+        "captionDe": "Dino Ivanov und Matilda Dinova",
+        "altDe": "Dino Ivanov und Matilda Dinova"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/matildadinova.jpg",
@@ -2389,14 +2635,18 @@
         "alt": "Jozo Piin",
         "caption": "Jozo Piin",
         "altEn": "Jozo, son of Pio",
-        "captionEn": "Jozo, son of Pio"
+        "captionEn": "Jozo, son of Pio",
+        "captionDe": "Jozo, Sohn von Pio",
+        "altDe": "Jozo, Sohn von Pio"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/jozopiin1.jpg",
         "alt": "Jozo Piin",
         "caption": "Jozo Piin",
         "altEn": "Jozo, son of Pio",
-        "captionEn": "Jozo, son of Pio"
+        "captionEn": "Jozo, son of Pio",
+        "captionDe": "Jozo, Sohn von Pio",
+        "altDe": "Jozo, Sohn von Pio"
       }
     ],
     "2.3.1.2.3.4.1": [
@@ -2424,7 +2674,9 @@
         "alt": "Pio Dominikov",
         "caption": "Pio Dominikov",
         "altEn": "Pio, son of Dominik",
-        "captionEn": "Pio, son of Dominik"
+        "captionEn": "Pio, son of Dominik",
+        "captionDe": "Pio, Sohn von Dominik",
+        "altDe": "Pio, Sohn von Dominik"
       }
     ],
     "2.3.1.2.3.4.5": [
@@ -2433,14 +2685,18 @@
         "alt": "Sveto Dominikov",
         "caption": "Sveto Dominikov",
         "altEn": "Sveto, son of Dominik",
-        "captionEn": "Sveto, son of Dominik"
+        "captionEn": "Sveto, son of Dominik",
+        "captionDe": "Sveto, Sohn von Dominik",
+        "altDe": "Sveto, Sohn von Dominik"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/sveto1.jpg",
         "alt": "Sveto Dominikov",
         "caption": "Sveto Dominikov",
         "altEn": "Sveto, son of Dominik",
-        "captionEn": "Sveto, son of Dominik"
+        "captionEn": "Sveto, son of Dominik",
+        "captionDe": "Sveto, Sohn von Dominik",
+        "altDe": "Sveto, Sohn von Dominik"
       }
     ],
     "2.3.1.2.3.5": [
@@ -2465,7 +2721,9 @@
         "alt": "Božica, Mara i Toma",
         "caption": "Božica, Mara i Toma",
         "altEn": "Božica, Mara and Toma",
-        "captionEn": "Božica, Mara and Toma"
+        "captionEn": "Božica, Mara and Toma",
+        "captionDe": "Božica, Mara und Toma",
+        "altDe": "Božica, Mara und Toma"
       }
     ],
     "2.3.1.2.3.5.1-K1": [
@@ -2483,7 +2741,9 @@
         "alt": "Mate Tomin",
         "caption": "Mate Tomin",
         "altEn": "Mate, son of Toma",
-        "captionEn": "Mate, son of Toma"
+        "captionEn": "Mate, son of Toma",
+        "captionDe": "Mate, Sohn von Toma",
+        "altDe": "Mate, Sohn von Toma"
       }
     ],
     "2.3.4.1.1.4.1": [
@@ -2499,14 +2759,19 @@
         "alt": "Grafički prikaz grananja prezimena",
         "caption": "Grafički prikaz grananja prezimena",
         "altEn": "Graphic representation of surname branching",
-        "captionEn": "Graphic representation of surname branching"
+        "captionEn": "Graphic representation of surname branching",
+        "captionDe": "Verzweigung des Familiennamens",
+        "altDe": "Verzweigung des Familiennamens"
       }
     ],
     "2.3.4.1.1.4.1.1": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/anetagacek.jpg",
         "alt": "Aneta rođ. Gacek, Zvonimirova supruga",
-        "caption": "Zvonimirova supruga Aneta"
+        "caption": "Zvonimirova supruga Aneta",
+        "captionEn": "Aneta, wife of Zvonimir",
+        "captionDe": "Aneta, Ehefrau von Zvonimir",
+        "altDe": "Aneta, Ehefrau von Zvonimir"
       }
     ],
     "2.3.4.1.1.4.2.1": [
@@ -2556,7 +2821,9 @@
         "alt": "Marijan Lovrin",
         "caption": "Marijan Lovrin",
         "altEn": "Marijan, son of Lovro",
-        "captionEn": "Marijan, son of Lovro"
+        "captionEn": "Marijan, son of Lovro",
+        "captionDe": "Marijan, Sohn von Lovro",
+        "altDe": "Marijan, Sohn von Lovro"
       }
     ],
     "2.3.4.1.3.1": [
@@ -2571,22 +2838,28 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/mijomarijanov.jpg",
         "alt": "Mijo i Slavka",
         "caption": "Mijo i Slavka",
-        "altEn": "Mijo i Slavka",
-        "captionEn": "Mijo i Slavka"
+        "altEn": "Mijo and Slavka",
+        "captionEn": "Mijo and Slavka",
+        "captionDe": "Mijo und Slavka",
+        "altDe": "Mijo und Slavka"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/mijoslavka.jpg",
         "alt": "Mijo i Slavka",
         "caption": "Mijo i Slavka",
         "altEn": "Mijo and Slavka",
-        "captionEn": "Mijo and Slavka"
+        "captionEn": "Mijo and Slavka",
+        "captionDe": "Mijo und Slavka",
+        "altDe": "Mijo und Slavka"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
         "alt": "Mijo Marijanov — gornji red, 2. osoba slijeva.",
         "caption": "Mijo Marijanov — gornji red, 2. osoba slijeva.",
         "altEn": "Mijo Marijanov — upper row, position 2 from the left.",
-        "captionEn": "Mijo Marijanov — upper row, position 2 from the left."
+        "captionEn": "Mijo Marijanov — upper row, position 2 from the left.",
+        "captionDe": "Mijo Marijanov — obere Reihe, 2. von links",
+        "altDe": "Mijo Marijanov — obere Reihe, 2. von links"
       }
     ],
     "2.3.4.1.3.1-K3": [
@@ -2594,8 +2867,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
         "alt": "Nada Mijina, udana Bilić — gornji red, 3. osoba slijeva.",
         "caption": "Nada Mijina, udana Bilić — gornji red, 3. osoba slijeva.",
-        "altEn": "Nada Mijina, udana Bilić — upper row, position 3 from the left.",
-        "captionEn": "Nada Mijina, udana Bilić — upper row, position 3 from the left."
+        "altEn": "Nada Mijina, married name Bilić — upper row, position 3 from the left.",
+        "captionEn": "Nada Mijina, married name Bilić — upper row, position 3 from the left.",
+        "captionDe": "Nada Mijina, verh. Bilić — obere Reihe, 3. von links",
+        "altDe": "Nada Mijina, verh. Bilić — obere Reihe, 3. von links"
       }
     ],
     "2.3.4.1.3.1-K4": [
@@ -2603,8 +2878,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
         "alt": "Maca Mijina, udana Knezović — gornji red, 1. osoba slijeva.",
         "caption": "Maca Mijina, udana Knezović — gornji red, 1. osoba slijeva.",
-        "altEn": "Maca Mijina, udana Knezović — upper row, position 1 from the left.",
-        "captionEn": "Maca Mijina, udana Knezović — upper row, position 1 from the left."
+        "altEn": "Maca Mijina, married name Knezović — upper row, position 1 from the left.",
+        "captionEn": "Maca Mijina, married name Knezović — upper row, position 1 from the left.",
+        "captionDe": "Maca Mijina, verh. Knezović — obere Reihe, 1. von links",
+        "altDe": "Maca Mijina, verh. Knezović — obere Reihe, 1. von links"
       }
     ],
     "2.3.4.1.3.1.1": [
@@ -2613,7 +2890,9 @@
         "alt": "Vinko Mijin — donji red, 1. osoba slijeva.",
         "caption": "Vinko Mijin — donji red, 1. osoba slijeva.",
         "altEn": "Vinko Mijin — lower row, position 1 from the left.",
-        "captionEn": "Vinko Mijin — lower row, position 1 from the left."
+        "captionEn": "Vinko Mijin — lower row, position 1 from the left.",
+        "captionDe": "Vinko Mijin — untere Reihe, 1. von links",
+        "altDe": "Vinko Mijin — untere Reihe, 1. von links"
       }
     ],
     "2.3.4.1.3.1.1-K1": [
@@ -2622,7 +2901,9 @@
         "alt": "Dragica Vinkova — donji red, 2. osoba slijeva.",
         "caption": "Dragica Vinkova — donji red, 2. osoba slijeva.",
         "altEn": "Dragica Vinkova — lower row, position 2 from the left.",
-        "captionEn": "Dragica Vinkova — lower row, position 2 from the left."
+        "captionEn": "Dragica Vinkova — lower row, position 2 from the left.",
+        "captionDe": "Dragica Vinkova — untere Reihe, 2. von links",
+        "altDe": "Dragica Vinkova — untere Reihe, 2. von links"
       }
     ],
     "2.3.4.1.3.1.1-SP-1": [
@@ -2630,8 +2911,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
         "alt": "Mara Dragica, rođ. Budimir — gornji red, 4. osoba slijeva.",
         "caption": "Mara Dragica, rođ. Budimir — gornji red, 4. osoba slijeva.",
-        "altEn": "Mara Dragica, rođ. Budimir — upper row, position 4 from the left.",
-        "captionEn": "Mara Dragica, rođ. Budimir — upper row, position 4 from the left."
+        "altEn": "Mara Dragica, née Budimir — upper row, position 4 from the left.",
+        "captionEn": "Mara Dragica, née Budimir — upper row, position 4 from the left.",
+        "captionDe": "Mara Dragica, geb. Budimir — obere Reihe, 4. von links",
+        "altDe": "Mara Dragica, geb. Budimir — obere Reihe, 4. von links"
       }
     ],
     "2.3.4.1.3.1.1.2": [
@@ -2640,7 +2923,9 @@
         "alt": "Svetko Vinkov",
         "caption": "Svetko Vinkov",
         "altEn": "Svetko, son of Vinko",
-        "captionEn": "Svetko, son of Vinko"
+        "captionEn": "Svetko, son of Vinko",
+        "captionDe": "Svetko, Sohn von Vinko",
+        "altDe": "Svetko, Sohn von Vinko"
       }
     ],
     "2.3.4.1.3.1.3": [
@@ -2656,7 +2941,9 @@
         "alt": "Milan Mijin — donji red, 3. osoba slijeva.",
         "caption": "Milan Mijin — donji red, 3. osoba slijeva.",
         "altEn": "Milan Mijin — lower row, position 3 from the left.",
-        "captionEn": "Milan Mijin — lower row, position 3 from the left."
+        "captionEn": "Milan Mijin — lower row, position 3 from the left.",
+        "captionDe": "Milan Mijin — untere Reihe, 3. von links",
+        "altDe": "Milan Mijin — untere Reihe, 3. von links"
       }
     ],
     "2.3.4.1.3.1.3.1": [
@@ -2665,7 +2952,9 @@
         "alt": "Nediljko Milanov",
         "caption": "Nediljko Milanov",
         "altEn": "Nediljko, son of Milan",
-        "captionEn": "Nediljko, son of Milan"
+        "captionEn": "Nediljko, son of Milan",
+        "captionDe": "Nediljko, Sohn von Milan",
+        "altDe": "Nediljko, Sohn von Milan"
       }
     ],
     "2.3.4.1.3.1.3.2": [
@@ -2682,15 +2971,19 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/anicamilos.jpg",
         "alt": "Anica r. Miloš",
         "caption": "Anica r. Miloš",
-        "altEn": "Anica r. Miloš",
-        "captionEn": "Anica r. Miloš"
+        "altEn": "Anica née Miloš",
+        "captionEn": "Anica née Miloš",
+        "captionDe": "Anica geb. Miloš",
+        "altDe": "Anica geb. Miloš"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/anica1.jpg",
         "alt": "Anica sa djecom",
         "caption": "Anica sa djecom",
-        "altEn": "Anica sa djecom",
-        "captionEn": "Anica sa djecom"
+        "altEn": "Anica with her children",
+        "captionEn": "Anica with her children",
+        "captionDe": "Anica mit ihren Kindern",
+        "altDe": "Anica mit ihren Kindern"
       }
     ],
     "2.3.4.1.3.1.3.3.1": [
@@ -2708,7 +3001,9 @@
         "alt": "Marijan Mijin — gornji red, 5. osoba slijeva.",
         "caption": "Marijan Mijin — gornji red, 5. osoba slijeva.",
         "altEn": "Marijan Mijin — upper row, position 5 from the left.",
-        "captionEn": "Marijan Mijin — upper row, position 5 from the left."
+        "captionEn": "Marijan Mijin — upper row, position 5 from the left.",
+        "captionDe": "Marijan Mijin — obere Reihe, 5. von links",
+        "altDe": "Marijan Mijin — obere Reihe, 5. von links"
       }
     ],
     "2.3.4.1.3.2": [
@@ -2736,14 +3031,18 @@
         "alt": "Sabina rođ. Patzak",
         "caption": "Sabina rođ. Patzak",
         "altEn": "Sabina, née Patzak",
-        "captionEn": "Sabina, née Patzak"
+        "captionEn": "Sabina, née Patzak",
+        "captionDe": "Sabina, geb. Patzak",
+        "altDe": "Sabina, geb. Patzak"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/sabinefamily.jpg",
         "alt": "Sabina s obitelji",
         "caption": "Carolina, Marc i Laura",
         "altEn": "Sabina and family",
-        "captionEn": "Sabina and family"
+        "captionEn": "Sabina and family",
+        "captionDe": "Sabina und Familie",
+        "altDe": "Sabina und Familie"
       }
     ],
     "2.3.4.1.3.2.5": [
@@ -2770,7 +3069,9 @@
         "caption": "Marija rođ. Lekić",
         "captionEn": "Marija née Lekić",
         "alt": "Marija rođ. Lekić",
-        "altEn": "Marija née Lekić"
+        "altEn": "Marija née Lekić",
+        "captionDe": "Marija geb. Lekić",
+        "altDe": "Marija geb. Lekić"
       }
     ],
     "3.1.1.1.4.2-SP-1": [
@@ -2779,7 +3080,9 @@
         "caption": "Anđa rođ. Kovač",
         "captionEn": "Anđa née Kovač",
         "alt": "Anđa rođ. Kovač",
-        "altEn": "Anđa née Kovač"
+        "altEn": "Anđa née Kovač",
+        "captionDe": "Anđa geb. Kovač",
+        "altDe": "Anđa geb. Kovač"
       }
     ],
     "3.1.1.2.8.1.2-SP-1": [
@@ -2788,7 +3091,9 @@
         "caption": "Milan Josipov i Slavka rođ. Budimir",
         "captionEn": "Milan Josipov and Slavka née Budimir",
         "alt": "Milan Josipov i Slavka rođ. Budimir",
-        "altEn": "Milan Josipov and Slavka née Budimir"
+        "altEn": "Milan Josipov and Slavka née Budimir",
+        "captionDe": "Milan Josipov und Slavka geb. Budimir",
+        "altDe": "Milan Josipov und Slavka geb. Budimir"
       }
     ],
     "3.1.1.2.8.1-SP-1": [
@@ -2797,14 +3102,18 @@
         "alt": "Anica rođ. Dragun",
         "caption": "Anica rođ. Dragun",
         "altEn": "Anica, née Dragun",
-        "captionEn": "Anica, née Dragun"
+        "captionEn": "Anica, née Dragun",
+        "captionDe": "Anica, geb. Dragun",
+        "altDe": "Anica, geb. Dragun"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ-SP-1-02.jpg",
         "alt": "Anica rođ. Dragun (1975.)",
         "caption": "Anica rođ. Dragun (1975.)",
         "altEn": "Anica née Dragun (1975)",
-        "captionEn": "Anica née Dragun (1975)"
+        "captionEn": "Anica née Dragun (1975)",
+        "captionDe": "Anica geb. Dragun (1975)",
+        "altDe": "Anica geb. Dragun (1975)"
       }
     ],
     "3.3.1.2.1.4.4-SP-1": [
@@ -2813,7 +3122,9 @@
         "caption": "Zlata rođ. Vučemil",
         "captionEn": "Zlata née Vučemil",
         "alt": "Zlata rođ. Vučemil",
-        "altEn": "Zlata née Vučemil"
+        "altEn": "Zlata née Vučemil",
+        "captionDe": "Zlata geb. Vučemil",
+        "altDe": "Zlata geb. Vučemil"
       }
     ],
     "2.3.4.1.3.2-K3": [
@@ -2849,7 +3160,9 @@
         "caption": "Danica rođ. Malenica",
         "captionEn": "Danica née Malenica",
         "alt": "Danica rođ. Malenica",
-        "altEn": "Danica née Malenica"
+        "altEn": "Danica née Malenica",
+        "captionDe": "Danica geb. Malenica",
+        "altDe": "Danica geb. Malenica"
       }
     ],
     "2.3.4.1.3.2.2.1": [
@@ -2858,7 +3171,9 @@
         "alt": "Robert Alojzov",
         "caption": "Robert Alojzov",
         "altEn": "Robert Alojzov — son of Alojz",
-        "captionEn": "Robert Alojzov — son of Alojz"
+        "captionEn": "Robert Alojzov — son of Alojz",
+        "captionDe": "Robert Alojzov — Sohn von Alojz",
+        "altDe": "Robert Alojzov — Sohn von Alojz"
       }
     ],
     "2.3.4.1.3.2.2-SP-1": [
@@ -2867,7 +3182,9 @@
         "alt": "Dragica Alojzova, rođ. Jurčević",
         "caption": "Dragica Alojzova, rođ. Jurčević",
         "altEn": "Dragica, née Jurčević — wife of Alojz",
-        "captionEn": "Dragica, née Jurčević — wife of Alojz"
+        "captionEn": "Dragica, née Jurčević — wife of Alojz",
+        "captionDe": "Dragica, geb. Jurčević — Ehefrau von Alojz",
+        "altDe": "Dragica, geb. Jurčević — Ehefrau von Alojz"
       }
     ],
     "3.1.1.2.8.1.1.1.1-SP-1": [
@@ -3007,7 +3324,9 @@
         "alt": "Matea Jozina",
         "caption": "Matea Jozina",
         "altEn": "Matea, daughter of Jozo",
-        "captionEn": "Matea, daughter of Jozo"
+        "captionEn": "Matea, daughter of Jozo",
+        "captionDe": "Matea, Tochter von Jozo",
+        "altDe": "Matea, Tochter von Jozo"
       }
     ],
     "3.1.1.2.8.1.2.1.2": [
@@ -3016,7 +3335,9 @@
         "alt": "Martin Jozin",
         "caption": "Martin Jozin",
         "altEn": "Martin, son of Jozo",
-        "captionEn": "Martin, son of Jozo"
+        "captionEn": "Martin, son of Jozo",
+        "captionDe": "Martin, Sohn von Jozo",
+        "altDe": "Martin, Sohn von Jozo"
       }
     ],
     "3.1.1.2.8.1.2.1-K1": [
@@ -3025,7 +3346,9 @@
         "alt": "Slavica Jozina",
         "caption": "Slavica Jozina",
         "altEn": "Slavica, daughter of Jozo",
-        "captionEn": "Slavica, daughter of Jozo"
+        "captionEn": "Slavica, daughter of Jozo",
+        "captionDe": "Slavica, Tochter von Jozo",
+        "altDe": "Slavica, Tochter von Jozo"
       }
     ],
     "3.1.1.2.8.1-K1": [
@@ -3034,7 +3357,9 @@
         "alt": "Slava Josipova",
         "caption": "Slava Josipova",
         "altEn": "Slava, daughter of Josip",
-        "captionEn": "Slava, daughter of Josip"
+        "captionEn": "Slava, daughter of Josip",
+        "captionDe": "Slava, Tochter von Josip",
+        "altDe": "Slava, Tochter von Josip"
       }
     ],
     "3.1.1.2.8.1.2.1-SP-1": [
@@ -3086,28 +3411,36 @@
         "alt": "Josip Marijanov",
         "caption": "Josip Marijanov",
         "altEn": "Josip, son of Marijan",
-        "captionEn": "Josip, son of Marijan"
+        "captionEn": "Josip, son of Marijan",
+        "captionDe": "Josip, Sohn von Marijan",
+        "altDe": "Josip, Sohn von Marijan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/josipmarijanov1.jpg",
         "alt": "Josip Marijanov",
         "caption": "Josip Marijanov",
         "altEn": "Josip, son of Marijan",
-        "captionEn": "Josip, son of Marijan"
+        "captionEn": "Josip, son of Marijan",
+        "captionDe": "Josip, Sohn von Marijan",
+        "altDe": "Josip, Sohn von Marijan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/josipmarijanov2.jpg",
         "alt": "Josip Marijanov",
         "caption": "Josip Marijanov",
         "altEn": "Josip, son of Marijan",
-        "captionEn": "Josip, son of Marijan"
+        "captionEn": "Josip, son of Marijan",
+        "captionDe": "Josip, Sohn von Marijan",
+        "altDe": "Josip, Sohn von Marijan"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/josipmarijanov3.jpg",
         "alt": "Josip Marijanov",
         "caption": "Josip Marijanov",
         "altEn": "Josip, son of Marijan",
-        "captionEn": "Josip, son of Marijan"
+        "captionEn": "Josip, son of Marijan",
+        "captionDe": "Josip, Sohn von Marijan",
+        "altDe": "Josip, Sohn von Marijan"
       }
     ],
     "3.1.1.2.8.1.2.2-SP-1": [
@@ -3116,7 +3449,9 @@
         "alt": "Ružica rođ. Glavaš",
         "caption": "Ružica rođ. Glavaš",
         "altEn": "Ružica née Glavaš",
-        "captionEn": "Ružica née Glavaš"
+        "captionEn": "Ružica née Glavaš",
+        "captionDe": "Ružica geb. Glavaš",
+        "altDe": "Ružica geb. Glavaš"
       }
     ],
     "3.1.1.2.8.1.2.2.1": [
@@ -3125,7 +3460,9 @@
         "alt": "David Ivanov",
         "caption": "David Ivanov",
         "altEn": "David, son of Ivan",
-        "captionEn": "David, son of Ivan"
+        "captionEn": "David, son of Ivan",
+        "captionDe": "David, Sohn von Ivan",
+        "altDe": "David, Sohn von Ivan"
       }
     ],
     "3.1.1.2.8.1.2.2.2": [
@@ -3134,7 +3471,9 @@
         "alt": "Milan Ivanov",
         "caption": "Milan Ivanov",
         "altEn": "Milan, son of Ivan",
-        "captionEn": "Milan, son of Ivan"
+        "captionEn": "Milan, son of Ivan",
+        "captionDe": "Milan, Sohn von Ivan",
+        "altDe": "Milan, Sohn von Ivan"
       }
     ],
     "4.1.1.4.4.1.2.2": [
@@ -3159,7 +3498,9 @@
         "alt": "Vesna i Mija",
         "caption": "Vesna i Mija",
         "altEn": "Vesna and Mija",
-        "captionEn": "Vesna and Mija"
+        "captionEn": "Vesna and Mija",
+        "captionDe": "Vesna und Mija",
+        "altDe": "Vesna und Mija"
       }
     ],
     "3.3.1.2.1.3.1.1": [
@@ -3174,8 +3515,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/mijojela.jpg",
         "alt": "Mijo Vinkov i Jela Krezo",
         "caption": "Mijo Vinkov i Jela Krezo",
-        "altEn": "Mijo Vinkov i Jela Krezo",
-        "captionEn": "Mijo Vinkov i Jela Krezo"
+        "altEn": "Mijo Vinkov and Jela Krezo",
+        "captionEn": "Mijo Vinkov and Jela Krezo",
+        "captionDe": "Mijo Vinkov und Jela Krezo",
+        "altDe": "Mijo Vinkov und Jela Krezo"
       }
     ],
     "3.3.1.2.1.3.1.1.2-SP-1": [
@@ -3183,8 +3526,10 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/anja.jpg",
         "alt": "Anja rođ. Paradžik",
         "caption": "Anja rođ. Paradžik",
-        "altEn": "Anja rođ. Paradžik",
-        "captionEn": "Anja rođ. Paradžik"
+        "altEn": "Anja née Paradžik",
+        "captionEn": "Anja née Paradžik",
+        "captionDe": "Anja geb. Paradžik",
+        "altDe": "Anja geb. Paradžik"
       }
     ],
     "3.3.1.2.1.3.1.1-SP-1": [
@@ -3193,7 +3538,9 @@
         "alt": "Jela rođ. Krezo",
         "caption": "Jela rođ. Krezo",
         "altEn": "Jela née Krezo",
-        "captionEn": "Jela née Krezo"
+        "captionEn": "Jela née Krezo",
+        "captionDe": "Jela geb. Krezo",
+        "altDe": "Jela geb. Krezo"
       }
     ],
     "3.3.1.2.1.3.1.1.1-K1": [
@@ -3202,7 +3549,9 @@
         "alt": "Mija Ivičina",
         "caption": "Mija Ivičina",
         "altEn": "Mija, daughter of Ivica",
-        "captionEn": "Mija, daughter of Ivica"
+        "captionEn": "Mija, daughter of Ivica",
+        "captionDe": "Mija, Tochter von Ivica",
+        "altDe": "Mija, Tochter von Ivica"
       }
     ],
     "3.3.1.2.1.3.1.4-SP-1": [
@@ -3211,7 +3560,9 @@
         "alt": "Brigita rođ. Horvatinčić",
         "caption": "Brigita rođ. Horvatinčić",
         "altEn": "Brigita née Horvatinčić",
-        "captionEn": "Brigita née Horvatinčić"
+        "captionEn": "Brigita née Horvatinčić",
+        "captionDe": "Brigita geb. Horvatinčić",
+        "altDe": "Brigita geb. Horvatinčić"
       }
     ],
     "3.3.1.2.1.3.1.3.2-SP-1": [
@@ -3220,14 +3571,18 @@
         "alt": "Antonio i Romana",
         "caption": "Antonio i Romana",
         "altEn": "Antonio and Romana",
-        "captionEn": "Antonio and Romana"
+        "captionEn": "Antonio and Romana",
+        "captionDe": "Antonio und Romana",
+        "altDe": "Antonio und Romana"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/romana.jpg",
         "alt": "Romana Antonijeva",
         "caption": "Romana Antonijeva",
         "altEn": "Romana, wife of Antonio",
-        "captionEn": "Romana, wife of Antonio"
+        "captionEn": "Romana, wife of Antonio",
+        "captionDe": "Romana, Ehefrau von Antonio",
+        "altDe": "Romana, Ehefrau von Antonio"
       }
     ],
     "3.3.1.2.1.3.1.3.3-SP-1": [
@@ -3236,14 +3591,18 @@
         "alt": "Dino i Martina",
         "caption": "Dino i Martina",
         "altEn": "Dino and Martina",
-        "captionEn": "Dino and Martina"
+        "captionEn": "Dino and Martina",
+        "captionDe": "Dino und Martina",
+        "altDe": "Dino und Martina"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/markanovic.jpg",
         "alt": "Martina rođ. Markanović",
         "caption": "Martina rođ. Markanović",
         "altEn": "Martina née Markanović",
-        "captionEn": "Martina née Markanović"
+        "captionEn": "Martina née Markanović",
+        "captionDe": "Martina geb. Markanović",
+        "altDe": "Martina geb. Markanović"
       }
     ],
     "3.3.1.2.1.3.1.4.1-SP-1": [
@@ -3261,14 +3620,18 @@
         "alt": "Vera rođ. Nikolovski",
         "caption": "Vera rođ. Nikolovski",
         "altEn": "Vera née Nikolovski",
-        "captionEn": "Vera née Nikolovski"
+        "captionEn": "Vera née Nikolovski",
+        "captionDe": "Vera geb. Nikolovski",
+        "altDe": "Vera geb. Nikolovski"
       },
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-SP-2-02.jpg",
         "alt": "Vera rođ. Nikolovski",
         "caption": "Vera rođ. Nikolovski",
         "altEn": "Vera née Nikolovski",
-        "captionEn": "Vera née Nikolovski"
+        "captionEn": "Vera née Nikolovski",
+        "captionDe": "Vera geb. Nikolovski",
+        "altDe": "Vera geb. Nikolovski"
       }
     ],
     "3.3.1.1.3.2.1.1.1-SP-1": [
@@ -3277,7 +3640,9 @@
         "alt": "Antonija rođ. Jurić",
         "caption": "Antonija rođ. Jurić",
         "altEn": "Antonija née Jurić",
-        "captionEn": "Antonija née Jurić"
+        "captionEn": "Antonija née Jurić",
+        "captionDe": "Antonija geb. Jurić",
+        "altDe": "Antonija geb. Jurić"
       }
     ],
     "3.3.1.2.1.3.1.3-SP-1": [

@@ -56,7 +56,9 @@
         alt: record.photoAlt || '',
         caption: record.photoCaption || '',
         altEn: record.photoAltEn || '',
-        captionEn: record.photoCaptionEn || ''
+        captionEn: record.photoCaptionEn || '',
+        altDe: record.photoAltDe || '',
+        captionDe: record.photoCaptionDe || ''
       });
     }
     if (Array.isArray(registeredPhotos)) candidates.push(...registeredPhotos);
@@ -468,10 +470,14 @@
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
       const img = document.createElement('img');
-      const photoAlt = LANG === 'en'
+      const photoAlt = LANG === 'de'
+        ? (photo.altDe || photo.captionDe || photo.caption || recLabel(rec) || detailsName.textContent)
+        : LANG === 'en'
         ? (photo.altEn || photo.captionEn || recLabel(rec) || detailsName.textContent)
         : (photo.alt || photo.caption);
-      const photoCaption = LANG === 'en'
+      const photoCaption = LANG === 'de'
+        ? (photo.captionDe || photo.caption || recLabel(rec) || detailsName.textContent)
+        : LANG === 'en'
         ? (photo.captionEn || recLabel(rec) || detailsName.textContent)
         : photo.caption;
       img.alt = String(photoAlt || photoCaption || detailsName.textContent);
@@ -935,7 +941,7 @@
     panX = (width - (bounds.minX + bounds.maxX) * scale) / 2;
     panY = (height - (bounds.minY + bounds.maxY) * scale) / 2;
     applyTransform();
-    if (!phoneBar) showStatus('Dijagram je uklopljen u prostor.');
+    if (!phoneBar) showStatus(LANG === 'de' ? 'Das Diagramm wurde an das Fenster angepasst.' : LANG === 'en' ? 'The diagram now fits the window.' : 'Dijagram je uklopljen u prostor.');
   }
 
   function zoomAt(factor, cx = workspace.clientWidth / 2, cy = workspace.clientHeight / 2) {
