@@ -1175,3 +1175,16 @@ body.branch-photo-lightbox-open {
   overflow-x: auto;
   max-width: 100%;
 }
+
+@media screen and (pointer:coarse) and (max-width:600px) {
+  .branch-card .branch-root-title .life-date {
+    white-space:normal!important;
+    overflow-wrap:anywhere;
+  }
+}
+@media screen and (pointer:coarse) and (max-width:600px) {
+  .branch-card h3[data-person-code], .branch-card h3[data-person-code] * {
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+}

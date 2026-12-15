@@ -311,3 +311,58 @@ body.site-shell-ready.diagram-wide .topbar > .home-btn {
   width: max-content !important;
   max-width: none !important;
 }
+
+/* Compact diagram controls for touch phones, including landscape. */
+.diagram-phone {display:none}
+@media screen and (pointer:coarse) and (max-width:600px),
+       screen and (pointer:coarse) and (max-width:960px) and (max-height:520px) {
+  body[data-diagram-panel] .site-layout {display:block;min-height:0}
+  body[data-diagram-panel] .diagram-shell {height:100vh;height:100dvh;min-height:0}
+  body[data-diagram-panel] .topbar,
+  body.site-shell-ready[data-diagram-panel]:not(.diagram-wide) .topbar {
+    display:flex;gap:6px;justify-content:center;padding:3px 8px;height:44px
+  }
+  body[data-diagram-panel] .topbar > a,
+  body[data-diagram-panel] #fullscreenDiagram {display:none!important}
+  body[data-diagram-panel] .title-wrap {flex:1}
+  body[data-diagram-panel] .title-wrap p {display:none}
+  body[data-diagram-panel] .title-wrap h1 {font-size:clamp(15px,4.4vw,19px);line-height:1.04}
+  body[data-diagram-panel] .diagram-header:not(.header-collapsed) .diagram-phone {
+    display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:0 6px 6px
+  }
+  .diagram-phone button {
+    background:#fffaf3;border:1px solid #aa967a;border-radius:7px;
+    font:600 14px Arial,sans-serif;color:#342a20;min-height:40px;padding:2px
+  }
+  .diagram-phone button[aria-expanded=true] {color:white;background:#315d49}
+  body[data-diagram-panel] .header-collapse-btn {bottom:-37px;right:4px}
+  body[data-diagram-panel] .site-shell,
+  body[data-diagram-panel] .toolbar,
+  body[data-diagram-panel] .guidebar,
+  body[data-diagram-panel] .action-group,
+  body[data-diagram-panel] .search-wrap {display:none}
+  body[data-diagram-panel=menu] .site-shell,
+  body[data-diagram-panel=search] .toolbar,
+  body[data-diagram-panel=view] .toolbar,
+  body[data-diagram-panel=help] .guidebar {
+    display:block;position:fixed;inset:91px 0 auto;z-index:90;overflow:auto;
+    width:100%;height:auto;max-height:calc(100vh - 91px);max-height:calc(100dvh - 91px);
+    overscroll-behavior:contain;box-shadow:0 4px 10px #0003;background:#f7f1e8
+  }
+  body[data-diagram-panel=menu] .site-shell {background:var(--shell-background,#e8d4b0)}
+  body[data-diagram-panel=view] .action-group {display:flex;flex-wrap:wrap;justify-content:center}
+  body[data-diagram-panel=search] .search-wrap {
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:6px
+  }
+  body[data-diagram-panel] .search-field span {display:block;font:600 13px Arial,sans-serif}
+  body[data-diagram-panel] .search-field input {font-size:16px;height:40px}
+  body[data-diagram-panel] .toolbar button {font-size:14px;min-height:40px;min-width:40px}
+  body[data-diagram-panel] .find-btn {grid-column:1/-1}
+  body[data-diagram-panel] .search-results {position:static;grid-column:1/-1;width:100%;max-height:none;overflow:visible}
+  body[data-diagram-panel] #diagramStatus {z-index:100;position:fixed;top:auto;bottom:10px}
+  body[data-diagram-panel] .person-details {touch-action:pan-y}
+}
+@media screen and (pointer:coarse) and (max-width:600px),
+       screen and (pointer:coarse) and (max-width:960px) and (max-height:520px) {
+  body[data-diagram-panel=""] #workspace:has(.person-details:not([hidden])) #diagramStatus {display:none}
+}

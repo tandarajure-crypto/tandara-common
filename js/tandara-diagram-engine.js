@@ -935,7 +935,7 @@
     panX = (width - (bounds.minX + bounds.maxX) * scale) / 2;
     panY = (height - (bounds.minY + bounds.maxY) * scale) / 2;
     applyTransform();
-    showStatus('Dijagram je uklopljen u prostor.');
+    if (!phoneBar) showStatus('Dijagram je uklopljen u prostor.');
   }
 
   function zoomAt(factor, cx = workspace.clientWidth / 2, cy = workspace.clientHeight / 2) {
@@ -951,6 +951,7 @@
     if (!pos) return;
     if (withZoom) scale = Math.max(scale, 1.42);
     scale = Math.min(scale, 2.1);
+    if (phoneBar) scale = Math.min(scale, (workspace.clientWidth - 32) / MAIN_W);
     panX = workspace.clientWidth / 2 - pos.cx * scale;
     panY = workspace.clientHeight / 2 - pos.cy * scale;
     applyTransform();
@@ -982,7 +983,58 @@
     }
   }
 
+  // Only install the compact controls on a phone. Keep the existing form and menu.
+  const phoneView = matchMedia('screen and (pointer: coarse) and (max-width: 600px), screen and (pointer: coarse) and (max-width: 960px) and (max-height: 520px)');
+  const phoneHeader = document.getElementById('diagramHeader');
+  let phoneBar;
+  function phonePanel(key = '') {
+    if (!phoneBar) return;
+    document.body.dataset.diagramPanel = key;
+    if (key) statusBox.classList.remove('show');
+    for (const control of phoneBar.children) {
+      control.setAttribute('aria-expanded', String(key === control.dataset.panel));
+    }
+    if (key !== 'search') {
+      if (document.activeElement?.closest('.search-wrap')) document.activeElement.blur();
+      closeResults();
+    }
+  }
+  function setupPhone() {
+    if (phoneBar) {
+      phonePanel();
+      phoneBar.remove();
+      phoneBar = null;
+      delete document.body.dataset.diagramPanel;
+    }
+    if (!phoneView.matches || !phoneHeader) return;
+    phoneBar = document.createElement('div');
+    phoneBar.className = 'diagram-phone';
+    const labels = LANG === 'de' ? ['Menü','Suche','Ansicht','Hilfe'] :
+      LANG === 'en' ? ['Menu','Search','View','Help'] : ['Izbornik','Traži','Prikaz','Upute'];
+    ['menu','search','view','help'].forEach((key, index) => {
+      const control = document.createElement('button');
+      control.type = 'button';
+      control.textContent = labels[index];
+      control.dataset.panel = key;
+      control.setAttribute('aria-expanded','false');
+      control.onclick = () => phonePanel(document.body.dataset.diagramPanel === key ? '' : key);
+      phoneBar.append(control);
+    });
+    phoneHeader.querySelector('.topbar').after(phoneBar);
+    document.body.dataset.diagramPanel = '';
+  }
+  setupPhone();
+  phoneView.addEventListener('change', setupPhone);
+  document.addEventListener('keydown', e => {
+    if (phoneBar && e.key === 'Escape') phonePanel();
+  });
+  document.addEventListener('click', e => {
+    if (!phoneBar || !document.body.dataset.diagramPanel || e.target.closest('#zoomIn,#zoomOut')) return;
+    if (e.target.closest('.header-collapse-btn,.action-group button,#workspace')) phonePanel();
+  });
+
   function focusCode(code, withZoom) {
+    if (phoneBar) phonePanel();
     if (!nodes[code]) return;
     expandAncestorsFor(code);
     selectedCode = code;
@@ -1230,7 +1282,7 @@
     dragMoved = false;
     dragStart = { x: event.clientX, y: event.clientY, panX, panY };
     workspace.classList.add('dragging');
-    try { svg.setPointerCapture(event.pointerId); } catch (_error) { /* no-op */ }
+    try { if (!phoneBar || event.pointerType !== "touch") svg.setPointerCapture(event.pointerId); } catch (_error) { /* no-op */ }
   });
 
   svg.addEventListener('pointermove', event => {
