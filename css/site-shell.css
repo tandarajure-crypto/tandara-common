@@ -776,6 +776,7 @@ a[aria-current="page"] {
     max-height: none;
 
     overflow: visible;
+    overflow-x: clip;
 
     border-right: 0;
 
