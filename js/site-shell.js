@@ -252,107 +252,6 @@
     }
   })();
 
-  // Attach Snježana's portrait wherever her existing, visible record is present.
-  function placeSnjezanaPortrait() {
-    // These living family portraits are for the private archive only.
-    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
-    const code = '3.3.1.1.3.1.3-K1';
-    const caption = 'Snježana marijanova';
-    const src = 'https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/snjezana.jpg';
-    const visibleName = value => /snje[zž]ana/i.test(String(value || ''));
-    const dataEl = document.getElementById('diagramData');
-    if (dataEl) {
-      const data = JSON.parse(dataEl.textContent);
-      for (const group of [data.nodes, data.primary]) {
-        const person = group && group[code];
-        if (!person || person.protected || !visibleName(person.label)) continue;
-        const photos = Array.isArray(person.photos) ? person.photos.slice() : [];
-        if (!photos.length && person.photo && person.photo !== src) {
-          photos.push({src:person.photo, alt:person.photoAlt || person.label, caption:person.photoCaption || person.label});
-        }
-        const existing = photos.find(photo => photo.src === src);
-        if (existing) Object.assign(existing, {alt:caption, caption});
-        else photos.push({src, alt:caption, caption});
-        Object.assign(person, {photo:src, photoEn:src, photoAlt:caption, photoAltEn:caption,
-          photoCaption:caption, photoCaptionEn:caption, photos});
-      }
-      dataEl.textContent = JSON.stringify(data);
-      return;
-    }
-    const entry = [...document.querySelectorAll('span[data-person-code], h3[data-person-code]')]
-      .find(el => el.dataset.personCode === code && visibleName(el.textContent));
-    if (!entry) return;
-    let figure = document.querySelector('figure[data-person-code="' + code + '"]');
-    if (!figure) {
-      const anchor = entry.closest('.family-code-list') || entry.closest('p') || entry;
-      const gallery = document.createElement('div');
-      gallery.className = 'person-photo-gallery';
-      figure = document.createElement('figure');
-      figure.className = 'person-photo';
-      figure.dataset.personCode = code;
-      gallery.append(figure);
-      anchor.after(gallery);
-    }
-    const link = document.createElement('a');
-    link.href = src; link.target = '_blank'; link.rel = 'noopener noreferrer';
-    const img = document.createElement('img');
-    img.src = src; img.alt = caption; img.loading = 'lazy'; img.decoding = 'async';
-    const label = document.createElement('figcaption');
-    label.textContent = caption;
-    link.append(img); figure.replaceChildren(link, label);
-  }
-
-  // Attach Silvana's portrait wherever her existing, visible record is present.
-  function placeSilvanaPortrait() {
-    // These living family portraits are for the private archive only.
-    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
-    const code = '2.3.4.1.3.1.4-K1';
-    const caption = 'Silvana Marijanova';
-    const src = 'https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/silvana.jpg';
-    const visibleName = value => /silvana/i.test(String(value || ''));
-    const dataEl = document.getElementById('diagramData');
-    if (dataEl) {
-      const data = JSON.parse(dataEl.textContent);
-      for (const group of [data.nodes, data.primary]) {
-        const person = group && group[code];
-        if (!person || person.protected || !visibleName(person.label)) continue;
-        const photos = Array.isArray(person.photos) ? person.photos.slice() : [];
-        if (!photos.length && person.photo && person.photo !== src) {
-          photos.push({src:person.photo, alt:person.photoAlt || person.label, caption:person.photoCaption || person.label});
-        }
-        const existing = photos.find(photo => photo.src === src);
-        if (existing) Object.assign(existing, {alt:caption, caption});
-        else photos.push({src, alt:caption, caption});
-        Object.assign(person, {photo:src, photoEn:src, photoAlt:caption, photoAltEn:caption,
-          photoCaption:caption, photoCaptionEn:caption, photos});
-      }
-      dataEl.textContent = JSON.stringify(data);
-      return;
-    }
-    const entry = [...document.querySelectorAll('span[data-person-code], h3[data-person-code]')]
-      .find(el => el.dataset.personCode === code && visibleName(el.textContent));
-    if (!entry) return;
-    let figure = document.querySelector('figure[data-person-code="' + code + '"]');
-    if (!figure) {
-      const anchor = entry.closest('.family-code-list') || entry.closest('p') || entry;
-      const gallery = document.createElement('div');
-      gallery.className = 'person-photo-gallery';
-      figure = document.createElement('figure');
-      figure.className = 'person-photo';
-      figure.dataset.personCode = code;
-      gallery.append(figure);
-      anchor.after(gallery);
-    }
-    const link = document.createElement('a');
-    link.href = src; link.target = '_blank'; link.rel = 'noopener noreferrer';
-    const img = document.createElement('img');
-    img.src = src; img.alt = caption; img.loading = 'lazy'; img.decoding = 'async';
-    const label = document.createElement('figcaption');
-    label.textContent = caption;
-    link.append(img); figure.replaceChildren(link, label);
-  }
-
-
   // Owner-confirmed lifespan for Milenka née Budimir.
   function updateMilenkaDates() {
     const code = '2.3.4.1.3.1.4-SP-1';
@@ -402,78 +301,6 @@
         if (node.parentElement.closest('span[data-person-code], h3[data-person-code]')) continue;
         node.textContent = replaceDates(node.textContent, en);
       }
-    }
-  }
-
-
-  // Additional photographs of Nediljko and his son, attached only to visible records.
-  function placeNediljkoFamilyPhotos() {
-    // These living family portraits are for the private archive only.
-    if (location.hostname === 'tandarajure-crypto.github.io' && location.pathname.startsWith('/Tandara/')) return;
-    const base = 'https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/';
-    const records = [
-      {code:'2.3.4.1.3.1.3.1', name:'Nediljko Milanov', caption:'Nediljko i Vesna', file:'nediljko.jpg', original:'nediljkomilanov62.jpg'},
-      {code:'2.3.4.1.3.1.3.1.1', name:'Milan Nediljkov', caption:'Milan Nediljkov', file:'nediljko2.jpg'}
-    ];
-    const dataEl = document.getElementById('diagramData');
-    if (dataEl) {
-      const data = JSON.parse(dataEl.textContent);
-      for (const r of records) for (const group of [data.nodes, data.primary]) {
-        const person = group && group[r.code];
-        if (!person || person.protected || !String(person.label).includes(r.name.split(' ')[0])) continue;
-        const photos = Array.isArray(person.photos) ? person.photos.slice() : [];
-        if (!photos.length && (person.photo || r.original)) photos.push({
-          src:person.photo || base + r.original,
-          caption:person.photoCaption || r.name, alt:person.photoAlt || r.name
-        });
-        const src = base + r.file;
-        const existing = photos.find(p => p.src === src);
-        if (existing) Object.assign(existing, {caption:r.caption, alt:r.caption});
-        else photos.push({src, caption:r.caption, alt:r.caption});
-        person.photos = photos;
-        if (!person.photo) Object.assign(person, {photo:photos[0].src, photoEn:photos[0].src,
-          photoCaption:photos[0].caption, photoCaptionEn:photos[0].caption,
-          photoAlt:photos[0].alt, photoAltEn:photos[0].alt});
-      }
-      dataEl.textContent = JSON.stringify(data);
-      return;
-    }
-    for (const r of records) {
-      const entries = [...document.querySelectorAll('[data-person-code]')]
-        .filter(el => el.dataset.personCode === r.code && el.textContent.includes(r.name.split(' ')[0]));
-      let heading = entries.find(el => /^H[234]$/.test(el.tagName));
-      const entry = entries.find(el => el.matches('span, p'));
-      if (!heading && !entry) continue;
-      if (!heading) {
-        const anchor = entry.closest('.family-code-list') || entry.closest('p') || entry;
-        heading = document.createElement('h3');
-        heading.dataset.personCode = r.code;
-        heading.textContent = r.code + '. ' + r.name;
-        anchor.after(heading);
-      }
-      let gallery;
-      for (let el = heading.nextElementSibling; el && !/^H[234]$/.test(el.tagName); el = el.nextElementSibling) {
-        if (el.classList.contains('person-photo-gallery')) { gallery = el; break; }
-      }
-      if (!gallery) {
-        gallery = document.createElement('div');
-        gallery.className = 'person-photo-gallery';
-        heading.after(gallery);
-      }
-      if (r.original) {
-        gallery.style.display = 'flex'; gallery.style.flexWrap = 'wrap';
-        gallery.style.gap = '16px'; gallery.style.alignItems = 'flex-start';
-      }
-      const src = base + r.file;
-      if ([...gallery.querySelectorAll('img')].some(img => img.getAttribute('src') === src)) continue;
-      const figure = document.createElement('figure');
-      figure.className = 'person-photo'; figure.dataset.personCode = r.code;
-      const link = document.createElement('a');
-      link.href = src; link.target = '_blank'; link.rel = 'noopener noreferrer';
-      const img = document.createElement('img');
-      img.src = src; img.alt = r.caption; img.loading = 'lazy'; img.decoding = 'async';
-      const caption = document.createElement('figcaption'); caption.textContent = r.caption;
-      link.append(img); figure.append(link, caption); gallery.append(figure);
     }
   }
 
@@ -533,12 +360,18 @@
     window.tandaraPublicRecordsReady = new Promise(resolve => {
       const supplement = document.createElement('script');
       supplement.src = new URL('js/public-memorials.js?v=20261105-marija-caption', new URL('/Tandara/', location.origin)).href;
-      supplement.onload = () => {  placeSnjezanaPortrait(); placeSilvanaPortrait(); updateMilenkaDates(); placeNediljkoFamilyPhotos(); updateMarinDaughtersDates(); resolve(); };
-      supplement.onerror = () => {  placeSnjezanaPortrait(); placeSilvanaPortrait(); updateMilenkaDates(); placeNediljkoFamilyPhotos(); updateMarinDaughtersDates(); console.error('TANDARA: public memorial supplement unavailable.'); resolve(); };
+      supplement.onload = () => {  updateMilenkaDates(); updateMarinDaughtersDates(); resolve(); };
+      supplement.onerror = () => {  updateMilenkaDates(); updateMarinDaughtersDates(); console.error('TANDARA: public memorial supplement unavailable.'); resolve(); };
       document.head.appendChild(supplement);
     });
-  } else if (!isGermanPage) {
-    placeSnjezanaPortrait(); placeSilvanaPortrait(); updateMilenkaDates(); placeNediljkoFamilyPhotos(); updateMarinDaughtersDates();
+  } else if (!isGermanPage && (location.hostname === 'privat-tvz.pages.dev' || /\/PRIVAT(?:\/|$)/i.test(location.pathname))) {
+    window.tandaraPrivateUpdatesReady = new Promise(resolve => {
+      const script = document.createElement('script');
+      script.src = new URL('js/private-family-updates.js', location.href).href;
+      script.onload = resolve; script.onerror = resolve;
+      document.head.appendChild(script);
+    });
+    updateMilenkaDates(); updateMarinDaughtersDates();
   }
 
   /* =======================================================

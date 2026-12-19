@@ -11,6 +11,7 @@
 
   // The public supplement patches #diagramData before it is parsed.
   if (window.tandaraPublicRecordsReady) await window.tandaraPublicRecordsReady;
+  if (window.tandaraPrivateUpdatesReady) await window.tandaraPrivateUpdatesReady;
 
   const dataEl = document.getElementById('diagramData');
   if (!dataEl) {
@@ -28,9 +29,10 @@
 
   // Central photo registry: each image is keyed by the person's unique genealogy code.
   // Public diagrams receive only the public mapping; the private site receives the combined mapping.
+  const isPrivateSite = window.location.hostname.toLowerCase() === 'privat-tvz.pages.dev' || /\/PRIVAT(?:\/|$)/i.test(window.location.pathname);
   let photoRegistry = { public: {}, private: {} };
   try {
-    const registryUrl = new URL('https://tandarajure-crypto.github.io/tandara-common/data/person-photo-map.json');
+    const registryUrl = isPrivateSite ? new URL('data/person-photo-map.json', location.href) : new URL('https://tandarajure-crypto.github.io/tandara-common/data/person-photo-map.json');
     const registryResponse = await fetch(registryUrl.href, { cache: 'no-cache' });
     if (registryResponse.ok) photoRegistry = await registryResponse.json();
   } catch (error) {
@@ -74,7 +76,7 @@
     if (photos.length || Array.isArray(record.photos)) record.photos = photos;
   }
 
-  const isPrivateSite = window.location.hostname.toLowerCase() === 'privat-tvz.pages.dev' || /\/PRIVAT(?:\/|$)/i.test(window.location.pathname);
+
   const registeredByCode = isPrivateSite
     ? { ...(photoRegistry.public || {}), ...(photoRegistry.private || {}) }
     : (photoRegistry.public || {});
