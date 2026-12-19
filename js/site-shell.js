@@ -714,7 +714,7 @@
           hr:
             Object.freeze({
               label:
-                "Život kroz 5 stoljeća",
+                "Život kroz pet stoljeća",
 
               route:
                 "zivot.html"
