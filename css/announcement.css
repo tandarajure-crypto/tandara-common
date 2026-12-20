@@ -293,3 +293,38 @@
   border-width: 3px;
   font-size: 32px;
 }
+
+/* Božić: fit the portrait card within 60% of the viewport on either axis. */
+.tandara-announcement--image-only:has(img[src*="/bozic-ricice-2026.webp"]) {
+  width: min(60vw, calc(60vh * 1122 / 1402));
+  width: min(60vw, calc(60dvh * 1122 / 1402));
+  max-width: 60vw;
+  max-height: 60vh;
+  max-height: 60dvh;
+}
+.tandara-announcement--image-only:has(img[src*="/bozic-ricice-2026.webp"])::backdrop {
+  background: rgb(5 11 24 / 35%);
+  backdrop-filter: none;
+}
+.tandara-announcement--image-only:has(img[src*="/bozic-ricice-2026.webp"]) .tandara-announcement__panel {
+  padding: 0;
+  overflow: visible;
+}
+.tandara-announcement--image-only .tandara-announcement__image[src*="/bozic-ricice-2026.webp"] {
+  width: 100%;
+  max-width: 60vw;
+  max-height: 60vh;
+  max-height: 60dvh;
+  align-self: center;
+}
+.tandara-announcement--image-only:has(img[src*="/bozic-ricice-2026.webp"]) .tandara-announcement__close {
+  position: absolute;
+  top: 0;
+  left: calc(100% + 6px);
+  right: auto;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  border-width: 3px;
+  font-size: 32px;
+}

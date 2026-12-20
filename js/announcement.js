@@ -14,6 +14,7 @@
   const commonRoot = new URL("../", script.src);
   const stylesheetUrl = new URL("css/announcement.css", commonRoot);
   stylesheetUrl.search = new URL(script.src).search;
+  stylesheetUrl.searchParams.set("layout", "christmas-2026");
 
   function loadStylesheet() {
     return new Promise((resolve) => {
@@ -285,7 +286,11 @@
         return;
       }
 
-      config = await response.json();
+      const schedule = await response.json();
+      const upcoming = Array.isArray(schedule?.upcoming) ? schedule.upcoming : [];
+      config = [schedule, ...upcoming].find(item =>
+        item?.enabled === true && isWithinSchedule(item)
+      );
     } catch (_error) {
       return;
     }
