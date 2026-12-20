@@ -258,3 +258,38 @@
     margin: 0;
   }
 }
+
+/* Očići: fit the portrait card within half the viewport on either axis. */
+.tandara-announcement--image-only:has(img[src*="/ocici.jpg"]) {
+  width: min(50vw, calc(50vh * 1199 / 1312));
+  width: min(50vw, calc(50dvh * 1199 / 1312));
+  max-width: 50vw;
+  max-height: 50vh;
+  max-height: 50dvh;
+}
+.tandara-announcement--image-only:has(img[src*="/ocici.jpg"])::backdrop {
+  background: rgb(5 11 24 / 35%);
+  backdrop-filter: none;
+}
+.tandara-announcement--image-only:has(img[src*="/ocici.jpg"]) .tandara-announcement__panel {
+  padding: 0;
+  overflow: visible;
+}
+.tandara-announcement--image-only .tandara-announcement__image[src*="/ocici.jpg"] {
+  width: 100%;
+  max-width: 50vw;
+  max-height: 50vh;
+  max-height: 50dvh;
+  align-self: center;
+}
+.tandara-announcement--image-only:has(img[src*="/ocici.jpg"]) .tandara-announcement__close {
+  position: absolute;
+  top: 0;
+  left: calc(100% + 6px);
+  right: auto;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  border-width: 3px;
+  font-size: 32px;
+}
