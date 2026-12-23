@@ -845,7 +845,12 @@
       if (item.code === "2.3.4.1.3") {
         html += `<text class="node-code" x="${MAIN_W / 2}" y="19" text-anchor="middle">LOVRINOVIĆI</text>`;
       }
-      if (isRoot && /\s+[–—-]\s+/.test(displayName)) {
+      if (item.code === '3.3.1.1.3.1') {
+        html += inlineNameSvg(LANG === 'en' ? 'Mate, son of Ivan' : LANG === 'de' ? 'Mate, Sohn von Ivan' : 'Mate Ivanov', 'node');
+        html += inlineDateSvg(rec, 'node');
+        const nickname = LANG === 'en' ? 'Originator of the PIKIĆI family nickname' : LANG === 'de' ? 'Begründer des Familienbeinamens PIKIĆI' : 'začetnik nadimka PIKIĆA';
+        html += `<text class="node-code" x="13" y="63" font-size="10" textLength="${LANG === 'hr' ? 125 : 220}" lengthAdjust="spacingAndGlyphs">${esc(nickname)}</text>`;
+      } else if (isRoot && /\s+[–—-]\s+/.test(displayName)) {
         html += rootNameAndDatesSvg(displayName, rec);
       } else {
         html += inlineNameSvg(displayName, 'node');
