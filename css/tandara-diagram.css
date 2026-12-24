@@ -389,3 +389,8 @@ body[data-diagram-panel="search"] .search-field[for="searchPerson"] { grid-colum
     grid-column: auto;
   }
 }
+
+/* HR Jurina grana: Nikola Franin — okvir prema oznaci S. */
+body[data-lang="hr"][data-root-code="1.0"] #nodesLayer .node[data-code="1.1.1"]:not(:hover):not(:focus):not(.selected):not(.search-focus) > rect {
+  stroke: #c9822b;
+}
