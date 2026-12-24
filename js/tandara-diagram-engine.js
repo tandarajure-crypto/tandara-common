@@ -1136,7 +1136,13 @@
 
   // Dvije riječi se podudaraju ako su iste ili imaju istu osnovu.
   function wordMatches(queryWord, nameWord) {
-    return queryWord === nameWord || wordStem(queryWord) === wordStem(nameWord);
+    const aliases = [
+      ['tereza', 'terezija', 'terezu', 'tereziju', 'tereze', 'terezije', 'terezi', 'tereziji'],
+      ['lea', 'leu', 'lee', 'lei', 'leom']
+    ];
+    return queryWord === nameWord
+      || wordStem(queryWord) === wordStem(nameWord)
+      || aliases.some(group => group.includes(queryWord) && group.includes(nameWord));
   }
 
   // Svaki upit mora se podudarati s nekom riječi u tekstu (ime, otac ili majka).
@@ -1152,12 +1158,12 @@
   // Ime osobe: prije pretrage uklanja godine iz zapisa.
   function matchPersonField(value, query) {
     if (!query) return true;
-    // Match complete consecutive name words, never stems or hidden aliases.
+    // Match consecutive name words, including inflections and explicit name variants.
     const tokens = normalize(query).replace(/-/g, ' ').split(/\s+/).filter(Boolean);
     if (!tokens.length) return false;
     const words = normalize(personName(value).replace(/\([^)]*\)/g, ' ').split(/\s+[–—]\s+/)[0])
       .replace(/-/g, ' ').split(/\s+/).filter(Boolean);
-    return words.some((word, i) => tokens.every((token, j) => words[i + j] === token));
+    return words.some((word, i) => tokens.every((token, j) => words[i + j] != null && wordMatches(token, words[i + j])));
   }
 
   // Šifra: traži podniz (npr. "3.1.1" nalazi sve što počinje tim kodom).
