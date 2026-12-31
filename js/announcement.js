@@ -14,7 +14,7 @@
   const commonRoot = new URL("../", script.src);
   const stylesheetUrl = new URL("css/announcement.css", commonRoot);
   stylesheetUrl.search = new URL(script.src).search;
-  stylesheetUrl.searchParams.set("layout", "christmas-2026");
+  stylesheetUrl.searchParams.set("layout", "nova-2027");
 
   function loadStylesheet() {
     return new Promise((resolve) => {
@@ -288,7 +288,23 @@
 
       const schedule = await response.json();
       const upcoming = Array.isArray(schedule?.upcoming) ? schedule.upcoming : [];
-      config = [schedule, ...upcoming].find(item =>
+      const entries = [schedule, ...upcoming];
+      // Recheck the schedule at the next start even if the previous card was dismissed.
+      const now = Date.now();
+      const next = Math.min(...entries.filter(item => item?.enabled === true)
+        .map(item => parseBoundary(item.startsAt)).filter(time => time > now));
+      if (Number.isFinite(next)) {
+        const wake = () => {
+          const delay = next - Date.now();
+          if (delay > 0) {
+            setTimeout(wake, Math.min(delay, 2147483647));
+            return;
+          }
+          initialize();
+        };
+        setTimeout(wake, Math.min(next - now, 2147483647));
+      }
+      config = entries.find(item =>
         item?.enabled === true && isWithinSchedule(item)
       );
     } catch (_error) {
