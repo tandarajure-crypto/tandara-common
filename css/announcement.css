@@ -330,16 +330,16 @@
 }
 
 /* Twice the Christmas poster width, bounded by the viewport. */
-.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"]) {
+.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"], img[src*="/newyear27.jpg"]) {
   width: min(calc(100vw - 16px), calc(120vh * 1122 / 1402));
   width: min(calc(100vw - 16px), calc(120dvh * 1122 / 1402));
   max-width: calc(100vw - 16px);
 }
-.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"]) .tandara-announcement__panel {
+.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"], img[src*="/newyear27.jpg"]) .tandara-announcement__panel {
   padding: 0;
   overflow: visible;
 }
-.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"]) .tandara-announcement__close {
+.tandara-announcement--image-only:has(img[src*="/nova-2027.webp"], img[src*="/newyear27.jpg"]) .tandara-announcement__close {
   position: absolute;
   top: 0;
   right: 0;
